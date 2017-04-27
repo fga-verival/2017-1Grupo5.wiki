@@ -100,7 +100,7 @@
 | Vitor           |     |                     |                       |               |
 | Thiago          |     |                     |                       |               |
 | Maria           |     |                     |                       |               |
-| Wesley          |     |                     |                       |               |
+| Wesley          |  Médio  |          Médio           |        Bom               |        Bom       |
 
 
 ## 5.3 Cronograma
