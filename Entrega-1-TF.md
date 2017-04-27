@@ -66,6 +66,7 @@ O objetivo do presente trabalho tem como objetivo criar um roteiro de métricas 
 <p align="justify">&emsp;&emsp;</p>
 A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa: **"Quais métricas métricas de performance para aplicações Ruby on Rails?"**
 >[2.2 Problemas](#22-Estratégia PICO)
+
 | Sigla PICO  |      Contexto      |
 |----------|:-------------:|
 | P - Problema |  Quais métricas para verificação de performance |
