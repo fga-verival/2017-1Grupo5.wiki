@@ -78,13 +78,30 @@
 <p align="justify">&emsp;&emsp;</p>
 
 # 5. Planejamento de Recursos
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
 
 ## 5.1 EAP
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;A EAP é uma ferramenta que se escolhido seu uso dentro de um trabalho, deve ser construída logo no início. Ela fornece uma visão ampla das principais etapas do projeto, para assim, ser utilizada no intuito de alinhar o entendimento geral do escopo entre as partes interessadas e serve também para integrar todas as áreas [1], além de que deve ser usada para validar a primeira definição de entregas com o cliente, patrocinador ou interessado em avaliar e acompanhar o projeto.</p>
+
+<p align="justify">&emsp;&emsp;A escolha de uso desta ferramenta veio pelo fato de ser um processo de trabalho ainda desconhecido e pela equipe ser muito grande, contendo nove pessoas, assim sendo, difícil o controle. A EAP ajudará no alinhamento total de toda a equipe para dar sequência ao projeto dando suporte a construção do cronograma.</p>
+
+![eap](https://cloud.githubusercontent.com/assets/18271197/25465187/28c9d00c-2ad7-11e7-9131-2384e739faef.png)
+
 
 ## 5.2 Descrição de Habilidades
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;Para poder alocar os recursos na elaboração do cronograma e controlar o nível de conhecimento das pessoas envolvidas, é importante evidenciar os conhecimentos gerais e específicos individuais dos membros da equipe, sendo assim, logo abaixo se encontra um quadro com o nível de conhecimento de cada um, onde a faixa é definida como Ruim, Médio e Bom</p>
+
+| Membro/Conteúdo | V&V | Revisão Sistemática | Ferramenta de Análise | Ruby on Rails |
+|-----------------|:---:|:-------------------:|:---------------------:|:-------------:|
+| Elmar           |  Médio  |          Médio          |           Bom           |       Ruim       |
+| Cecília         |     |                     |                       |               |
+| Emanuel         |     |                     |                       |               |
+| Lucas           |     |                     |                       |               |
+| Vitor           |     |                     |                       |               |
+| Thiago          |     |                     |                       |               |
+| Maria           |     |                     |                       |               |
+| Wesley          |     |                     |                       |               |
+
 
 ## 5.3 Cronograma
 <p align="justify">&emsp;&emsp;</p>
