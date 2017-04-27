@@ -1,44 +1,21 @@
 [1. Introdução](#1-introdução)
 
-Em um software, não basta apenas que os requisitos funcionais estejam de acordo com o que o cliente espera, mas também alguns requisitos mais abstratos, que são os requisitos não funcionais. 
-
-Os requisitos não funcionais são abrangentes em sua forma de medir para poder verificar se está de acordo com o que se espera do software em desenvolvimento. Estes requisitos abrangem: 
-* Funcionalidade;
-* Usabilidade;
-* Confiabilidade;
-* Performance;
-* Suportabilidade.
-
-Este projeto se concentra na categoria **desempenho**.
 >[1.1 Objetivo](#11-objetivo)
 
-Assim como as outras categorias de requisitos não funcionais, o desempenho de um software possuem métricas difíceis de estimar, várias variáveis que se relacionam em um fator de desempenho como hardware, rede, etc e muitas vezes é difícil de saber o que se deve mensurar.
-
-O objetivo do presente trabalho tem como objetivo criar um roteiro de métricas a serem medidas em uma aplicação desenvolvida em Ruby on Rails, para que possa servir como um guia para estes projetos.
 >[1.2 Visão Geral](#12-visão-geral)
 
 >[1.3 Acrônimos e Abreviações](#13-acrônimos-e-abreviações)
 
 [2. Tema](#2-tema)
 >[2.1 Descrição](#21-descrição)
-A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa: **"Quais métricas métricas de performance para aplicações Ruby on Rails?"**
->[2.2 Problemas](#22-Estratégia PICO)
-| Sigla PICO  |      Contexto      |
-|----------|:-------------:|
-| P - Problema |  Quais métricas para verificação de performance |
-| I - Intervenção |    Aplicar métricas por benchmarking testing em uma aplicação Ruby on Rails   |
-| C - Comparação | Nenhuma. |
-| O - Outcome (resultado) | Métricas para medir performance em Ruby on Rails |
+
 >[2.3 Proposta de Solução](#23-proposta-de-solução)
 >>[2.3.1 Objetivo Geral](#231-objetivo-geral)
-Encontrar quais métricas para se medir por benchmarking testing, sendo o requisito não funcional a referência.
+
 >>[2.3.2 Objetivo Específico](#232-objetivo-específico)
-Aplicar as métricas em uma aplicação Ruby on Rails por meio de benchmarking testing.
 
 >>[2.3.3 Ferramentas](#233-ferramentas)
 >>>[2.3.3.2 Ferramenta de Análise](#2332-ferramenta-de-análise)
-* Benchmarking Testing
-   * O próprio Framework possui uma ferramenta interna de benchmarking test que será utilizado no projeto. Para detalhes, acessar: http://guides.rubyonrails.org/v3.2.13/performance_testing.html
 
 [3. Projeto](#3-projeto)
 
@@ -83,9 +60,22 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 
 # 1. Introdução
 <p align="justify">&emsp;&emsp;</p>
+Em um software, não basta apenas que os requisitos funcionais estejam de acordo com o que o cliente espera, mas também alguns requisitos mais abstratos, que são os requisitos não funcionais. 
+
+Os requisitos não funcionais são abrangentes em sua forma de medir para poder verificar se está de acordo com o que se espera do software em desenvolvimento. Estes requisitos abrangem: 
+* Funcionalidade;
+* Usabilidade;
+* Confiabilidade;
+* Performance;
+* Suportabilidade.
+
+Este projeto se concentra na categoria **desempenho**.
 
 ## 1.1 Objetivo
 <p align="justify">&emsp;&emsp;</p>
+Assim como as outras categorias de requisitos não funcionais, o desempenho de um software possuem métricas difíceis de estimar, várias variáveis que se relacionam em um fator de desempenho como hardware, rede, etc e muitas vezes é difícil de saber o que se deve mensurar.
+
+O objetivo do presente trabalho tem como objetivo criar um roteiro de métricas a serem medidas em uma aplicação desenvolvida em Ruby on Rails, para que possa servir como um guia para estes projetos.
 
 ## 1.2 Visão Geral
 <p align="justify">&emsp;&emsp;</p>
@@ -95,6 +85,14 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 
 # 2. Tema
 <p align="justify">&emsp;&emsp;</p>
+A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa: **"Quais métricas métricas de performance para aplicações Ruby on Rails?"**
+>[2.2 Problemas](#22-Estratégia PICO)
+| Sigla PICO  |      Contexto      |
+|----------|:-------------:|
+| P - Problema |  Quais métricas para verificação de performance |
+| I - Intervenção |    Aplicar métricas por benchmarking testing em uma aplicação Ruby on Rails   |
+| C - Comparação | Nenhuma. |
+| O - Outcome (resultado) | Métricas para medir performance em Ruby on Rails |
 
 ## 2.1 Descrição
 <p align="justify">&emsp;&emsp;</p>
@@ -107,18 +105,19 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 
 ### 2.3.1 Objetivo Geral
 <p align="justify">&emsp;&emsp;</p>
+Encontrar quais métricas para se medir por benchmarking testing, sendo o requisito não funcional a referência.
 
 ### 2.3.2 Objetivo Específico
 <p align="justify">&emsp;&emsp;</p>
+Aplicar as métricas em uma aplicação Ruby on Rails por meio de benchmarking testing.
 
 ### 2.3.3 Ferramentas
 <p align="justify">&emsp;&emsp;</p>
 
-#### 2.3.3.1 Revisão Sistemática
+#### 2.3.3.1 Ferramenta de Análise
 <p align="justify">&emsp;&emsp;</p>
-
-#### 2.3.3.2 Ferramenta de Análise
-<p align="justify">&emsp;&emsp;</p>
+* Benchmarking Testing
+   * O próprio Framework possui uma ferramenta interna de benchmarking test que será utilizado no projeto. Para detalhes, acessar: http://guides.rubyonrails.org/v3.2.13/performance_testing.html
 
 # 5. Planejamento de Recursos
 <p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
