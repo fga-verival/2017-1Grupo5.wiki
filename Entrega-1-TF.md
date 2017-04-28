@@ -9,17 +9,19 @@
 [2. Tema](#2-tema)
 >[2.1 Descrição](#21-descrição)
 
+>[2.2 Problemas](#22-problemas)
+
 >[2.3 Proposta de Solução](#23-proposta-de-solução)
 >>[2.3.1 Objetivo Geral](#231-objetivo-geral)
 
 >>[2.3.2 Objetivo Específico](#232-objetivo-específico)
 
 >>[2.3.3 Ferramentas](#233-ferramentas)
+>>>[2.3.3.1 Revisão Sistemática](#2331-revisão-sistemática)
+
 >>>[2.3.3.2 Ferramenta de Análise](#2332-ferramenta-de-análise)
 
 [3. Projeto](#3-projeto)
-
-
 
 [4. Abordagem Proposta](#4-abordagem-proposta)
 >[4.1 Justificativa](#41-justificativa)
@@ -38,67 +40,70 @@
 [7. Referência Bibliográfica](#7-referência-bibliográfica)
 
 # 1. Introdução
-<p align="justify">&emsp;&emsp;</p>
-Em um software, não basta apenas que os requisitos funcionais estejam de acordo com o que o cliente espera, mas também alguns requisitos mais abstratos, que são os requisitos não funcionais. 
+<p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está em acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
 
-Os requisitos não funcionais são abrangentes em sua forma de medir para poder verificar se está de acordo com o que se espera do software em desenvolvimento. Estes requisitos abrangem: 
 * Funcionalidade;
 * Usabilidade;
 * Confiabilidade;
 * Performance;
 * Suportabilidade.
 
-Este projeto se concentra na categoria **desempenho**.
+<p align="justify">&emsp;&emsp;Este projeto tem o intuito de descrever como será o trabalho realizado em cima da faixa de Perfomance e Confiabilidade medindo o <b>desempenho</b> de um sistema.</p>
 
 ## 1.1 Objetivo
-<p align="justify">&emsp;&emsp;</p>
-Assim como as outras categorias de requisitos não funcionais, o desempenho de um software possuem métricas difíceis de estimar, várias variáveis que se relacionam em um fator de desempenho como hardware, rede, etc e muitas vezes é difícil de saber o que se deve mensurar.
+<p align="justify">&emsp;&emsp;Sendo feita a escolha do objetivo com base nas faixas de qualidade de requisitos não funcionais, o desempenho, área escolhida, possue métricas difíceis de coletar e analisar. Para realizar a medição, deve-se considerar várias variáveis que se relacionam em um fator de desempenho como, hardware e rede, além da margem de bugs e erros das ferramentas utilizadas para a análise e sem um conhecimento base sobre a área de verificação e validação e medição e análise, muitas vezes é difícil de saber o que se deve mensurar.</p>
 
-O objetivo do presente trabalho tem como objetivo criar um roteiro de métricas a serem medidas em uma aplicação desenvolvida em Ruby on Rails, para que possa servir como um guia para estes projetos.
+<p align="justify">&emsp;&emsp;Afim de seguir a proposta citada no paragrafo anterior, este documento tem como objetivo criar um roteiro de métricas de desempenho a serem medidas em uma aplicação desenvolvida em Ruby on Rails.</p>
 
 ## 1.2 Visão Geral
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finzaliando este documento, será apresentado os resultados esperados pelo time.</p>
 
 ## 1.3 Acrônimos e Abreviações
 <p align="justify">&emsp;&emsp;</p>
 
 # 2. Tema
-<p align="justify">&emsp;&emsp;</p>
-A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa: **"Quais métricas métricas de performance para aplicações Ruby on Rails?"**
+<p align="justify">&emsp;&emsp;Este tópico tem o intuito de descrver o tema escolhido para elaboração do artigo e seus problemas. Será detalhada a proposta de solução e as técnicas e ferramentas que serão usadas para seguir o projeto com sucesso.</p>
 
->[2.2 Problemas](#22-problemas)
+## 2.1 Descrição
+<p align="justify">&emsp;&emsp;Segundo o site da funpar, o teste de desempenho é uma classe de testes implementada e executada para caracterizar e avaliar o desempenho relacionado a características do objetivo do teste, como perfis de andamento, fluxo de execução, tempos de resposta, confiabilidade e limites operacionais. Com base nessa definição e ainda no material fornecido no site, o tipos de testes escolhidos para serem realizados neste projeto são:</p>
 
-| Sigla PICO  |      Contexto      |
+* **Teste de carga:** Verifica a aceitabilidade do comportamento de desempenho do objetivo do teste em condições operacionais variáveis (como número de usuários, número de transações, etc.), enquanto a configuração permanece constante.
+* **Teste de stress:** Verifica a aceitabilidade do comportamento de desempenho do objetivo do teste quando condições anormais ou extremas forem encontradas, como a redução dos recursos ou um número extremamente alto de usuários.
+
+<p align="justify">&emsp;&emsp;Para criar um software de qualidade é necessário que se realizem testes e análises do mesmo, durante todo o processo de desenvolvimento e não só no final, como é realizado na maioria dos casos. Quando realizado previamente, os testes resultam na diminuição de custos para corrigir falhas, aumentando assim a qualidade do produto e o valor agregado do mesmo.</p>
+
+## 2.2 Problemas
+<p align="justify">&emsp;&emsp;Como é evidenciado no estudo realizado por Vinicius Sabadoti [2], a área de teste começou a ter força no Brasil apenas por volta de 2006, mesmo novo assim, hoje ja existem vários pessoas muito bem capacitadas e a área continua em constante crescimento e evolução no país por conta do aumento no nível de complexidade dos softwares. Essa complexidade acarreta na grande responsabilidade de incrementar também a gerência de qualidade, confiabilidade e desempenho, então como é evidenciado, mais uma vez o desempenho de um software se mostra como um ponto chave na garantia de sua qualidade.</p>
+<p align="justify">&emsp;&emsp;O grande problema é que mesmo com toda essa demanda na área, realizar testes em um software é uma forma muito cara e demorada para elaboração de um produto no grande mercado consumidor brasileiro, então as empresas optam apenas por desenvolver o mais rápido possível sem preocuções mais técnicas.</p>
+<p align="justify">&emsp;&emsp;Então, este trabalho além de ser baseado no contexto descrito, também vem vem com a proposta de encontrar possíveis erros e problemas dentro de aplicações Ruby on Rails, para assim, fornecer uma pequena base de estudo para que outros praticantes da área de software possam escolher as melhores tecnologias em seus projetos.</p>
+
+## 2.3 Proposta de Solução
+<p align="justify">&emsp;&emsp;Buscando seguir o escopo do trabalho em cima do problema descrito, serão seguidos os seguintes parâmetros:</p>
+
+| Sigla PICO  | Contexto |
 |----------|:-------------:|
 | P - Problema |  Quais métricas para verificação de performance |
 | I - Intervenção |    Aplicar métricas por benchmarking testing em uma aplicação Ruby on Rails   |
 | C - Comparação | Nenhuma. |
 | O - Outcome (resultado) | Métricas para medir performance em Ruby on Rails |
 
-## 2.1 Descrição
-<p align="justify">&emsp;&emsp;</p>
-
-## 2.2 Problemas
-<p align="justify">&emsp;&emsp;</p>
-
-## 2.3 Proposta de Solução
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa afim de atender as necessidades do problema: <b>"Quais métricas métricas de performance para aplicações Ruby on Rails?"</b></p>
 
 ### 2.3.1 Objetivo Geral
-<p align="justify">&emsp;&emsp;</p>
-Encontrar quais métricas para se medir por benchmarking testing, sendo o requisito não funcional a referência.
+<p align="justify">&emsp;&emsp;Encontrar quais métricas para se medir por benchmarking testing, sendo o requisito não funcional a referência.</p>
 
 ### 2.3.2 Objetivo Específico
-<p align="justify">&emsp;&emsp;</p>
-Aplicar as métricas em uma aplicação Ruby on Rails por meio de benchmarking testing.
+<p align="justify">&emsp;&emsp;Aplicar as métricas em uma aplicação Ruby on Rails por meio de benchmarking testing.</p>
 
 ### 2.3.3 Ferramentas
+
+#### 2.3.3.2 Revisão Sistemática
 <p align="justify">&emsp;&emsp;</p>
 
-#### 2.3.3.1 Ferramenta de Análise
-<p align="justify">&emsp;&emsp;</p>
-* Benchmarking Testing
-   * O próprio Framework possui uma ferramenta interna de benchmarking test que será utilizado no projeto. Para detalhes, acessar: http://guides.rubyonrails.org/v3.2.13/performance_testing.html
+#### 2.3.3.2 Ferramenta de Análise
+<b>Benchmarking Testing</b>
+
+* O próprio Framework possui uma ferramenta interna de benchmarking test que será utilizado no projeto. Para detalhes, acessar: http://guides.rubyonrails.org/v3.2.13/performance_testing.html
 
 # 3. Projeto
 ## Product Backlog
@@ -152,3 +157,9 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 
 ## 5.3 Cronograma
 <p align="justify">&emsp;&emsp;</p>
+
+# 7. Referência Bibliográfica
+
+[1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
+
+[2] Vinicius Sabadoti, Historico sobre testes de software. Disponível em <<https://viniciussabadoti.wordpress.com/2010/08/03/historico-sobre-testes-de-software/>>. Acessado em 26 de Abril de 2017.
