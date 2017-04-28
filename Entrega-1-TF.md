@@ -42,7 +42,7 @@
 ## 1.1 Objetivo
 <p align="justify">&emsp;&emsp;Sendo feita a escolha do objetivo com base nas faixas de qualidade de requisitos não funcionais, o desempenho, área escolhida, possue métricas difíceis de coletar e analisar. Para realizar a medição, deve-se considerar várias variáveis que se relacionam em um fator de desempenho como, hardware e rede, além da margem de bugs e erros das ferramentas utilizadas para a análise e sem um conhecimento base sobre a área de verificação e validação e medição e análise, muitas vezes é difícil de saber o que se deve mensurar.</p>
 
-<p align="justify">&emsp;&emsp;Afim de seguir a proposta citada no paragrafo anterior, este documento tem como objetivo criar um roteiro de métricas de desempenho a serem medidas em uma aplicação desenvolvida em Ruby on Rails.</p>
+<p align="justify">&emsp;&emsp;A fim de seguir a proposta citada no paragrafo anterior, este documento tem como objetivo criar um roteiro de métricas de desempenho a serem medidas em uma aplicação desenvolvida em Ruby on Rails.</p>
 
 ## 1.2 Visão Geral
 <p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finzaliando este documento, será apresentado os resultados esperados pelo time.</p>
@@ -61,7 +61,7 @@
 ## 2.2 Problemas
 <p align="justify">&emsp;&emsp;Como é evidenciado no estudo realizado por Vinicius Sabadoti [2], a área de teste começou a ter força no Brasil apenas por volta de 2006, mesmo novo assim, hoje ja existem vários pessoas muito bem capacitadas e a área continua em constante crescimento e evolução no país por conta do aumento no nível de complexidade dos softwares. Essa complexidade acarreta na grande responsabilidade de incrementar também a gerência de qualidade, confiabilidade e desempenho, então como é evidenciado, mais uma vez o desempenho de um software se mostra como um ponto chave na garantia de sua qualidade.</p>
 <p align="justify">&emsp;&emsp;O grande problema é que mesmo com toda essa demanda na área, realizar testes em um software é uma forma muito cara e demorada para elaboração de um produto no grande mercado consumidor brasileiro, então as empresas optam apenas por desenvolver o mais rápido possível sem preocuções mais técnicas.</p>
-<p align="justify">&emsp;&emsp;Então, este trabalho além de ser baseado no contexto descrito, também vem vem com a proposta de encontrar possíveis erros e problemas dentro de aplicações Ruby on Rails, para assim, fornecer uma pequena base de estudo para que outros praticantes da área de software possam escolher as melhores tecnologias em seus projetos.</p>
+<p align="justify">&emsp;&emsp;Então, este trabalho além de ser baseado no contexto descrito, também vem com a proposta de criar um roteiro de testes que possa ser aplicado em aplicações Ruby on Rails e usando como teste a aplicação Avalia+.</p>
 
 ## 2.3 Proposta de Solução
 <p align="justify">&emsp;&emsp;Buscando seguir o escopo do trabalho em cima do problema descrito, serão seguidos os seguintes parâmetros:</p>
@@ -73,7 +73,7 @@
 | C - Comparação | Nenhuma. |
 | O - Outcome (resultado) | Métricas para medir performance em Ruby on Rails |
 
-<p align="justify">&emsp;&emsp;A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa afim de atender as necessidades do problema: <b>"Quais métricas métricas de performance para aplicações Ruby on Rails?"</b></p>
+<p align="justify">&emsp;&emsp;A partir do processo de revisão sistemática que se encontra em detalhes na próxima subseção, chegou-se à seguinte pergunta de pesquisa a fim de atender as necessidades do problema: <b>"Quais métricas métricas de performance para aplicações Ruby on Rails?"</b></p>
 
 ### 2.3.1 Objetivo Geral
 <p align="justify">&emsp;&emsp;Encontrar quais métricas para se medir por benchmarking testing, sendo o requisito não funcional a referência.</p>
