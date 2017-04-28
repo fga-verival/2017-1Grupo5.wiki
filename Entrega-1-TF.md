@@ -21,19 +21,12 @@
 
 [3. Projeto](#3-projeto)
 
-[4. Abordagem Proposta](#4-abordagem-proposta)
->[4.1 Justificativa](#41-justificativa)
+[4. Planejamento de Recursos](#4-planejamento-de-recursos)
+>[4.1 EAP](#41-eap)
 
->[4.2 Modelagem do Processo](#42-modelagem-do-processo)
+>[4.2 Descrição de Habilidades](#42-descrição-de-habilidades)
 
-[5. Planejamento de Recursos](#5-planejamento-de-recursos)
->[5.1 EAP](#51-eap)
-
->[5.2 Descrição de Habilidades](#52-descrição-de-habilidades)
-
-[6. Resultados Esperados](#6-resultados-esperados)
-
-[7. Referência Bibliográfica](#7-referência-bibliográfica)
+[5. Referência Bibliográfica](#5-referência-bibliográfica)
 
 # 1. Introdução
 <p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está em acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
@@ -91,20 +84,22 @@
 ### 2.3.3 Ferramentas
 
 #### 2.3.3.1 Revisão Sistemática
-<p align="justify">&emsp;&emsp;
-* String de Busca
-A partir da pergunta de pesquisa selecionada pelo PICO, chegou-se às seguintes strings de busca:
-   * "software metrics" OR "software verification" AND "performance"
-   * "benchmarking software testing performance"
-   * "software metrics performance"
 
-* Critérios de Seleção
-   * Artigos que relacionam software e medida de desempenho;
-   * Artigos que relacionam framework com performance.
-   * Exclusos qualquer artigo que não seja de ciência da computação e engenharia.
-* Base
-   * Scopus
-</p>
+**String de Busca**
+
+<p align="justify">&emsp;&emsp;A partir da pergunta de pesquisa selecionada pelo PICO, chegou-se às seguintes strings de busca:</p>
+   
+* "software metrics" OR "software verification" AND "performance"
+* "benchmarking software testing performance"
+* "software metrics performance"
+
+**Critérios de Seleção**
+* Artigos que relacionam software e medida de desempenho;
+* Artigos que relacionam framework com performance.
+* Exclusos qualquer artigo que não seja de ciência da computação e engenharia.
+
+**Base**
+* Scopus
 
 #### 2.3.3.2 Ferramenta de Análise
 <b>Benchmarking Testing</b>
@@ -134,10 +129,10 @@ A partir da pergunta de pesquisa selecionada pelo PICO, chegou-se às seguintes 
 ## Benchmarking Testing
 O teste de benchmarking funciona por meio de referências dadas para medir a performance, no caso do projeto, as referências serão a partir dos requisitos não funcionais. 
 
-# 5. Planejamento de Recursos
+# 4. Planejamento de Recursos
 <p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
 
-## 5.1 EAP
+## 4.1 EAP
 <p align="justify">&emsp;&emsp;A EAP é uma ferramenta que se escolhido seu uso dentro de um trabalho, deve ser construída logo no início. Ela fornece uma visão ampla das principais etapas do projeto, para assim, ser utilizada no intuito de alinhar o entendimento geral do escopo entre as partes interessadas e serve também para integrar todas as áreas [1], além de que deve ser usada para validar a primeira definição de entregas com o cliente, patrocinador ou interessado em avaliar e acompanhar o projeto.</p>
 
 <p align="justify">&emsp;&emsp;A escolha de uso desta ferramenta veio pelo fato de ser um processo de trabalho ainda desconhecido e pela equipe ser muito grande, contendo nove pessoas, assim sendo, difícil o controle. A EAP ajudará no alinhamento total de toda a equipe para dar sequência ao projeto dando suporte a construção do cronograma.</p>
@@ -145,7 +140,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 ![eap](https://cloud.githubusercontent.com/assets/18271197/25465187/28c9d00c-2ad7-11e7-9131-2384e739faef.png)
 
 
-## 5.2 Descrição de Habilidades
+## 4.2 Descrição de Habilidades
 <p align="justify">&emsp;&emsp;Para poder alocar os recursos na elaboração do cronograma e controlar o nível de conhecimento das pessoas envolvidas, é importante evidenciar os conhecimentos gerais e específicos individuais dos membros da equipe, sendo assim, logo abaixo se encontra um quadro com o nível de conhecimento de cada um, onde a faixa é definida como Ruim, Médio e Bom</p>
 
 | Membro/Conteúdo | V&V | Revisão Sistemática | Ferramenta de Análise | Ruby on Rails |
@@ -160,7 +155,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 | Wesley          |  Médio  |          Médio           |        Bom               |        Bom       |
 | Danilo          |  Médio  |          Médio           |        Bom               |        Bom       |
 
-# 7. Referência Bibliográfica
+# 5. Referência Bibliográfica
 
 [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
 
