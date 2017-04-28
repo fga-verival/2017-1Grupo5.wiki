@@ -4,8 +4,6 @@
 
 >[1.2 Visão Geral](#12-visão-geral)
 
->[1.3 Acrônimos e Abreviações](#13-acrônimos-e-abreviações)
-
 [2. Tema](#2-tema)
 >[2.1 Descrição](#21-descrição)
 
@@ -33,8 +31,6 @@
 
 >[5.2 Descrição de Habilidades](#52-descrição-de-habilidades)
 
->[5.3 Cronograma](53-cronograma)
-
 [6. Resultados Esperados](#6-resultados-esperados)
 
 [7. Referência Bibliográfica](#7-referência-bibliográfica)
@@ -58,14 +54,11 @@
 ## 1.2 Visão Geral
 <p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finzaliando este documento, será apresentado os resultados esperados pelo time.</p>
 
-## 1.3 Acrônimos e Abreviações
-<p align="justify">&emsp;&emsp;</p>
-
 # 2. Tema
 <p align="justify">&emsp;&emsp;Este tópico tem o intuito de descrver o tema escolhido para elaboração do artigo e seus problemas. Será detalhada a proposta de solução e as técnicas e ferramentas que serão usadas para seguir o projeto com sucesso.</p>
 
 ## 2.1 Descrição
-<p align="justify">&emsp;&emsp;Segundo o site da funpar, o teste de desempenho é uma classe de testes implementada e executada para caracterizar e avaliar o desempenho relacionado a características do objetivo do teste, como perfis de andamento, fluxo de execução, tempos de resposta, confiabilidade e limites operacionais. Com base nessa definição e ainda no material fornecido no site, o tipos de testes escolhidos para serem realizados neste projeto são:</p>
+<p align="justify">&emsp;&emsp;Segundo o site da funpar [3], o teste de desempenho é uma classe de testes implementada e executada para caracterizar e avaliar o desempenho relacionado a características do objetivo do teste, como perfis de andamento, fluxo de execução, tempos de resposta, confiabilidade e limites operacionais. Com base nessa definição e ainda no material fornecido no site, o tipos de testes escolhidos para serem realizados neste projeto são:</p>
 
 * **Teste de carga:** Verifica a aceitabilidade do comportamento de desempenho do objetivo do teste em condições operacionais variáveis (como número de usuários, número de transações, etc.), enquanto a configuração permanece constante.
 * **Teste de stress:** Verifica a aceitabilidade do comportamento de desempenho do objetivo do teste quando condições anormais ou extremas forem encontradas, como a redução dos recursos ou um número extremamente alto de usuários.
@@ -97,7 +90,7 @@
 
 ### 2.3.3 Ferramentas
 
-#### 2.3.3.2 Revisão Sistemática
+#### 2.3.3.1 Revisão Sistemática
 <p align="justify">&emsp;&emsp;</p>
 
 #### 2.3.3.2 Ferramenta de Análise
@@ -124,10 +117,9 @@
 * US02
    * Os produtos da lista deverão ter operações de um CRUD completo;
    * Os produtos adicionados deverão ter um id, nome do produto, descrição, data de adição e de alteração.
-## NFR
+
 ## Benchmarking Testing
 O teste de benchmarking funciona por meio de referências dadas para medir a performance, no caso do projeto, as referências serão a partir dos requisitos não funcionais. 
-## Projeto em Ruby on Rails
 
 # 5. Planejamento de Recursos
 <p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
@@ -146,20 +138,19 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 | Membro/Conteúdo | V&V | Revisão Sistemática | Ferramenta de Análise | Ruby on Rails |
 |-----------------|:---:|:-------------------:|:---------------------:|:-------------:|
 | Elmar           |  Médio  |          Médio          |           Bom           |       Ruim       |
-| Cecília         |     |                     |                       |               |
-| Emanuel         |     |                     |                       |               |
-| Lucas           |     |                     |                       |               |
-| Vitor           |     |                     |                       |               |
-| Thiago          |     |                     |                       |               |
-| Maria           |     |                     |                       |               |
+| Cecília         |  Ruim   |        Médio             |         Ruim              |       Ruim        |
+| Emanuel         |  Bom   |         Bom            |        Médio               |       Médio        |
+| Lucas           |  Médio   |         Médio            |        Ruim               |       Bom        |
+| Vitor           |  Médio   |         Ruim            |        Médio               |       Bom        |
+| Thiago          |  Ruim   |         Bom            |        Ruim               |       Bom        |
+| Maria           |  Ruim   |         Bom            |        Ruim               |       Ruim        |
 | Wesley          |  Médio  |          Médio           |        Bom               |        Bom       |
-
-
-## 5.3 Cronograma
-<p align="justify">&emsp;&emsp;</p>
+| Danilo          |  Médio  |          Médio           |        Bom               |        Bom       |
 
 # 7. Referência Bibliográfica
 
 [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
 
 [2] Vinicius Sabadoti, Historico sobre testes de software. Disponível em <<https://viniciussabadoti.wordpress.com/2010/08/03/historico-sobre-testes-de-software/>>. Acessado em 26 de Abril de 2017.
+
+[3] Funpar, Teste de Desempenho. Disponível em <<http://www.funpar.ufpr.br:8080/rup/process/workflow/test/co_perfo.htm>>. Acessado em 26 de Abril de 2017.
