@@ -91,7 +91,20 @@
 ### 2.3.3 Ferramentas
 
 #### 2.3.3.1 Revisão Sistemática
-<p align="justify">&emsp;&emsp;</p>
+<p align="justify">&emsp;&emsp;
+* String de Busca
+A partir da pergunta de pesquisa selecionada pelo PICO, chegou-se às seguintes strings de busca:
+   * "software metrics" OR "software verification" AND "performance"
+   * "benchmarking software testing performance"
+   * "software metrics performance"
+
+* Critérios de Seleção
+   * Artigos que relacionam software e medida de desempenho;
+   * Artigos que relacionam framework com performance.
+   * Exclusos qualquer artigo que não seja de ciência da computação e engenharia.
+* Base
+   * Scopus
+</p>
 
 #### 2.3.3.2 Ferramenta de Análise
 <b>Benchmarking Testing</b>
