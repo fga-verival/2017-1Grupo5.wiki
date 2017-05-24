@@ -28,12 +28,12 @@
 >[4.2 Modelagem dos Testes](#42-modelagem-dos-testes)
 >>[4.2.1 Descrição](#421-descrição)
 
-[5. Planejamento de Recursos](#4-planejamento-de-recursos)
+[5. Planejamento de Recursos](#5-planejamento-de-recursos)
 >[5.1 EAP](#41-eap)
 
->[5.2 Descrição de Habilidades](#42-descrição-de-habilidades)
+>[5.2 Descrição de Habilidades](#52-descrição-de-habilidades)
 
-[6. Referência Bibliográfica](#5-referência-bibliográfica)
+[6. Referência Bibliográfica](#6-referência-bibliográfica)
 
 # 1. Introdução
 <p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está em acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
@@ -203,14 +203,14 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 
 | Membro/Conteúdo | V&V | Revisão Sistemática | Ferramenta de Análise | Ruby on Rails |
 |-----------------|:---:|:-------------------:|:---------------------:|:-------------:|
-| Elmar           |  Médio  |          Médio          |           Bom           |       Ruim       |
-| Cecília         |  Ruim   |        Médio             |         Ruim              |       Ruim        |
-| Emanuel         |  Bom   |         Bom            |        Médio               |       Médio        |
+| Elmar           |  Bom  |          Médio          |           Bom           |       Ruim       |
+| Cecília         |  Ruim   |        Ruim             |         Médio              |       Médio        |
+| Emanuel         |  Médio   |         Bom            |        Ruim               |       Médio        |
 | Lucas           |  Médio   |         Médio            |        Ruim               |       Bom        |
-| Vitor           |  Médio   |         Ruim            |        Médio               |       Bom        |
+| Vitor           |  Ruim   |         Ruim            |        Médio               |       Bom        |
 | Thiago          |  Ruim   |         Bom            |        Ruim               |       Bom        |
 | Maria           |  Ruim   |         Bom            |        Ruim               |       Ruim        |
-| Wesley          |  Médio  |          Médio           |        Bom               |        Bom       |
+| Wesley          |  Bom  |          Médio           |        Bom               |        Bom       |
 | Danilo          |  Médio  |          Médio           |        Bom               |        Bom       |
 
 # 6. Referência Bibliográfica
@@ -220,3 +220,5 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 [2] Vinicius Sabadoti, Historico sobre testes de software. Disponível em <<https://viniciussabadoti.wordpress.com/2010/08/03/historico-sobre-testes-de-software/>>. Acessado em 26 de Abril de 2017.
 
 [3] Funpar, Teste de Desempenho. Disponível em <<http://www.funpar.ufpr.br:8080/rup/process/workflow/test/co_perfo.htm>>. Acessado em 26 de Abril de 2017.
+
+[4] Qualidade Br, Cargos Fábrica de Testes. Disponível em <<https://qualidadebr.wordpress.com/tag/cargos/>>. Acessado em 22 de Maio de 2017.
