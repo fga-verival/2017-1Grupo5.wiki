@@ -115,7 +115,7 @@
 
 # 3. Projeto
 ## Product Backlog
- Para a idealização do projeto modelo, criou-se três histórias de usuário base para o sistema, considerando-se como a menor pontuação representando a criação de uma controller integrada com uma view, sendo a pontuação mínima igual a 2.
+ Para a idealização do projeto modelo, criou-se duas histórias de usuário base para o sistema, considerando-se como a menor pontuação representando a criação de uma controller integrada com uma view, sendo a pontuação mínima igual a 2.
 
 | US |      Descrição     |  Pontuação |
 |----|:-----------------------------------------------------------------------------------------------------:|--:|
