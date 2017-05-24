@@ -21,12 +21,19 @@
 
 [3. Projeto](#3-projeto)
 
-[4. Planejamento de Recursos](#4-planejamento-de-recursos)
->[4.1 EAP](#41-eap)
+[4. Processo](#4-processo)
+>[4.1 Modelagem de Verificação](#41-modelagem-de-verificação)
+>>[4.1.1 Descrição](#411-descrição)
 
->[4.2 Descrição de Habilidades](#42-descrição-de-habilidades)
+>[4.2 Modelagem dos Testes](#42-modelagem-dos-testes)
+>>[4.2.1 Descrição](#421-descrição)
 
-[5. Referência Bibliográfica](#5-referência-bibliográfica)
+[5. Planejamento de Recursos](#4-planejamento-de-recursos)
+>[5.1 EAP](#41-eap)
+
+>[5.2 Descrição de Habilidades](#42-descrição-de-habilidades)
+
+[6. Referência Bibliográfica](#5-referência-bibliográfica)
 
 # 1. Introdução
 <p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está em acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
@@ -129,10 +136,61 @@
 ## Benchmarking Testing
 O teste de benchmarking funciona por meio de referências dadas para medir a performance, no caso do projeto, as referências serão a partir dos requisitos não funcionais. 
 
-# 4. Planejamento de Recursos
+# 4. Processo
+
+## 4.1 Modelagem de Verificação
+<p align="justify">&emsp;&emsp;O processo de Verificação está modelado respeitando as requisições e restrições impostas na documentação do nível D do MPS br na parte de resultados esperados da área de verificação.</p>
+
+![processo de ver val](https://cloud.githubusercontent.com/assets/18271197/26408950/8b577fa4-4075-11e7-90d2-cdbc48e95e7a.png)
+
+<p align="justify">&emsp;&emsp;Dentro de todo processo de verificação e validação de algumas empresa ou projeto existem bem definidos os papéis do setor de testes. Os que serão usados nestes projeto e seus respectivos responsáveis estão listados logo abaixo.</p>
+
+* <b>Papéis</b>
+>* Gerente de Testes - Elmar
+>* Líder de Testes - Wesley
+>* Arquiteto de Testes - Danilo
+>* Analista de Testes - Thiago
+>* Analistas de Automação de Testes - Vitor e Cecília
+>* Testadores - Lucas, Maria e Emanuel
+
+### 4.1.1 Descrição
+
+|Atividade|Descrição|Papéis|Pontos atendidos|
+|:-:|:-:|:-:|:-:|
+|**Escolher objetivos de controle**|Escolha dos pontos do projeto que devem ser realizadas as análises|Equipe|VER 1|
+|**Definir estratégia e critérios de análise**|Modelagem dos processos, estratégias de análise e definição das métricas e seus indicadores|Gerente de Testes, Analista de Testes e Líder de Testes|VER 2 e VER 3|
+|**Definir Cronograma de Ver&Val**|Elaboração da EAP e do Cronograma|Equipe|VER 2|
+|**Escolher e preparar ambiente de Testes**|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Arquiteto de Testes e Testadores|VER 3|
+|**Definir ferramentas, técnicas e papéis**|Escolher ferramentas para testes, técnicas de verificação e definir papéis para a equipe|Arquiteto de Testes, Analista de Testes e Gerente de Testes|VER 3|
+|**Execução dos Testes|Executar testes|Analista de automação de Testes, Testadores e Líder de Testes|VER 4 e VER 5|
+|**Análise dos Resultados**|Analisar resultados vindos dos testes|Gerente de Testes|VER 6
+
+## 4.2 Modelagem dos Testes
+<p align="justify">&emsp;&emsp;A modelagem do processo de testes se encaixa paralelamente dentro das atividades do processo de verificação.</p>
+
+![processo de testes](https://cloud.githubusercontent.com/assets/18271197/26409049/d9507526-4075-11e7-825c-b06f11261df9.png)
+
+### 4.2.1 Descrição
+
+* **Descrição dos losangos**
+>* **Cinza:** inspeção realizada pelo Gerente e Líder de Testes
+>* **Amarelo:** Comparação dos dados do projeto em questão com os adicionados da primeira atividades
+
+ 
+|Atividade|Descrição|Papéis|Referência ao processo de verificação|
+|:-:|:-:|:-:|:-:|
+|Adicionar dados de testes de desempenho|Procurar e anotar dados de outros projetos parecidos para futuras comparações|Equipe|Escolher objetivos de controle|
+|Gerar os Casos de testes abstratos|Descrever casos de testes de base para a execução|Analista de Testes e Gerente de Testes|Definir estratégia e critérios de análise|
+|Gerar Script de Desempenho|Elaboração da EAP e do Cronograma|Analista de Testes e Líder de Testes|Definir estratégia e critérios de análise|
+|Plano de Testes|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Gerente de Testes|Definir técnicas, ferramentas e papéis|
+|Execução dos Testes|Executar plano de testes|Analista de automação de Testes e Testadores|Execução dos Testes|
+|Reportar resultados|Anotar resultados dos testes|Líder de Testes|Execução dos Testes
+|Analisar resultados|Analisar resultados vindos dos testes|Gerente de Testes|Análise dos Resultados
+
+# 5. Planejamento de Recursos
 <p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
 
-## 4.1 EAP
+## 5.1 EAP
 <p align="justify">&emsp;&emsp;A EAP é uma ferramenta que se escolhido seu uso dentro de um trabalho, deve ser construída logo no início. Ela fornece uma visão ampla das principais etapas do projeto, para assim, ser utilizada no intuito de alinhar o entendimento geral do escopo entre as partes interessadas e serve também para integrar todas as áreas [1], além de que deve ser usada para validar a primeira definição de entregas com o cliente, patrocinador ou interessado em avaliar e acompanhar o projeto.</p>
 
 <p align="justify">&emsp;&emsp;A escolha de uso desta ferramenta veio pelo fato de ser um processo de trabalho ainda desconhecido e pela equipe ser muito grande, contendo nove pessoas, assim sendo, difícil o controle. A EAP ajudará no alinhamento total de toda a equipe para dar sequência ao projeto dando suporte a construção do cronograma.</p>
@@ -140,7 +198,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 ![eap](https://cloud.githubusercontent.com/assets/18271197/25465187/28c9d00c-2ad7-11e7-9131-2384e739faef.png)
 
 
-## 4.2 Descrição de Habilidades
+## 5.2 Descrição de Habilidades
 <p align="justify">&emsp;&emsp;Para poder alocar os recursos na elaboração do cronograma e controlar o nível de conhecimento das pessoas envolvidas, é importante evidenciar os conhecimentos gerais e específicos individuais dos membros da equipe, sendo assim, logo abaixo se encontra um quadro com o nível de conhecimento de cada um, onde a faixa é definida como Ruim, Médio e Bom</p>
 
 | Membro/Conteúdo | V&V | Revisão Sistemática | Ferramenta de Análise | Ruby on Rails |
@@ -155,7 +213,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 | Wesley          |  Médio  |          Médio           |        Bom               |        Bom       |
 | Danilo          |  Médio  |          Médio           |        Bom               |        Bom       |
 
-# 5. Referência Bibliográfica
+# 6. Referência Bibliográfica
 
 [1] PMI (PROJECT MANAGEMENT INSTITUTE). Um Guia do Conhecimento em Gerenciamento de Projetos (Guia PMBOK®) – Quinta Edição. Newtown Square: Project Management Institute, 2009.
 
