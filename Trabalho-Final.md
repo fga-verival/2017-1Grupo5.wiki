@@ -162,7 +162,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 |**Definir Cronograma de Ver&Val**|Elaboração da EAP e do Cronograma|Equipe|VER 2|
 |**Escolher e preparar ambiente de Testes**|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Arquiteto de Testes e Testadores|VER 3|
 |**Definir ferramentas, técnicas e papéis**|Escolher ferramentas para testes, técnicas de verificação e definir papéis para a equipe|Arquiteto de Testes, Analista de Testes e Gerente de Testes|VER 3|
-|**Execução dos Testes|Executar testes|Analista de automação de Testes, Testadores e Líder de Testes|VER 4 e VER 5|
+|**Execução dos Testes**|Executar testes|Analista de automação de Testes, Testadores e Líder de Testes|VER 4 e VER 5|
 |**Análise dos Resultados**|Analisar resultados vindos dos testes|Gerente de Testes|VER 6
 
 ## 4.2 Modelagem dos Testes
@@ -176,16 +176,15 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 >* **Cinza:** inspeção realizada pelo Gerente e Líder de Testes
 >* **Amarelo:** Comparação dos dados do projeto em questão com os adicionados da primeira atividades
 
- 
 |Atividade|Descrição|Papéis|Referência ao processo de verificação|
 |:-:|:-:|:-:|:-:|
-|Adicionar dados de testes de desempenho|Procurar e anotar dados de outros projetos parecidos para futuras comparações|Equipe|Escolher objetivos de controle|
-|Gerar os Casos de testes abstratos|Descrever casos de testes de base para a execução|Analista de Testes e Gerente de Testes|Definir estratégia e critérios de análise|
-|Gerar Script de Desempenho|Elaboração da EAP e do Cronograma|Analista de Testes e Líder de Testes|Definir estratégia e critérios de análise|
-|Plano de Testes|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Gerente de Testes|Definir técnicas, ferramentas e papéis|
-|Execução dos Testes|Executar plano de testes|Analista de automação de Testes e Testadores|Execução dos Testes|
-|Reportar resultados|Anotar resultados dos testes|Líder de Testes|Execução dos Testes
-|Analisar resultados|Analisar resultados vindos dos testes|Gerente de Testes|Análise dos Resultados
+|**Adicionar dados de testes de desempenho**|Procurar e anotar dados de outros projetos parecidos para futuras comparações|Equipe|Escolher objetivos de controle|
+|**Gerar os Casos de testes abstratos**|Descrever casos de testes de base para a execução|Analista de Testes e Gerente de Testes|Definir estratégia e critérios de análise|
+|**Gerar Script de Desempenho**|Elaboração da EAP e do Cronograma|Analista de Testes e Líder de Testes|Definir estratégia e critérios de análise|
+|**Plano de Testes**|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Gerente de Testes|Definir técnicas, ferramentas e papéis|
+|**Execução dos Testes**|Executar plano de testes|Analista de automação de Testes e Testadores|Execução dos Testes|
+|**Reportar resultados**|Anotar resultados dos testes|Líder de Testes|Execução dos Testes
+|**Analisar resultados**|Analisar resultados vindos dos testes|Gerente de Testes|Análise dos Resultados
 
 # 5. Planejamento de Recursos
 <p align="justify">&emsp;&emsp;Este tópico tem a finalidade de descrever a estratégia de trabalho que a equipe definiu para alocar e controlar os recursos do projeto.</p>
@@ -193,7 +192,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 ## 5.1 EAP
 <p align="justify">&emsp;&emsp;A EAP é uma ferramenta que se escolhido seu uso dentro de um trabalho, deve ser construída logo no início. Ela fornece uma visão ampla das principais etapas do projeto, para assim, ser utilizada no intuito de alinhar o entendimento geral do escopo entre as partes interessadas e serve também para integrar todas as áreas [1], além de que deve ser usada para validar a primeira definição de entregas com o cliente, patrocinador ou interessado em avaliar e acompanhar o projeto.</p>
 
-<p align="justify">&emsp;&emsp;A escolha de uso desta ferramenta veio pelo fato de ser um processo de trabalho ainda desconhecido e pela equipe ser muito grande, contendo nove pessoas, assim sendo, difícil o controle. A EAP ajudará no alinhamento total de toda a equipe para dar sequência ao projeto dando suporte a construção do cronograma.</p>
+<p align="justify">&emsp;&emsp;A escolha de uso desta ferramenta veio pelo fato de ser um processo de trabalho ainda desconhecido e pela equipe ser muito grande, contendo nove pessoas, assim sendo, difícil o controle. A EAP ajudará no alinhamento total de toda a equipe para dar sequência ao projeto dando suporte a verificação de atividades do processo ja realizadas.</p>
 
 ![eap](https://cloud.githubusercontent.com/assets/18271197/25465187/28c9d00c-2ad7-11e7-9131-2384e739faef.png)
 
