@@ -214,7 +214,7 @@ mommy.make(Protocolo, numero='76', ano='2016', anulado=False)
 
 # 4. Plano de Testes
 
-Os roteiros de testes encontram-se no link abaixo:
+O roteiro de testes encontra-se no link abaixo:
 
 https://docs.google.com/document/d/1WIXhff8yfjamik6yYNvb2SdyZqcxMgpumcZyegXG4OI/edit?usp=sharing
 
