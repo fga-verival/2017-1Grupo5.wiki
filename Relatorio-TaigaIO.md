@@ -83,8 +83,7 @@ Conta com um design simples, faz uso do modelo Kanban ou Scrum, ou ambos. Backlo
 
 <p align="justify">&emsp;&emsp;Para o desenvolvimento deste trabalho foram escolhidos os seguintes níveis.</p>
 
-  * <p align="justify"><b>Teste de Sistema:</b> Teste realizado em cima do sistema finalizado, completo e integrado com banco de dados, hardware, processos etc. Serve para avaliar a
-confiabilidade do software com seus requisitos levantados. Está envolvido em um nível mais alto de abstração.</p>
+  * <p align="justify"><b>Teste de Sistema:</b> Teste realizado em cima do sistema finalizado, completo e integrado com banco de dados, hardware, processos etc. Serve para avaliar a confiabilidade do software com seus requisitos levantados. Está envolvido em um nível mais alto de abstração.</p>
 
   * <p align="justify"><b>Teste de Unidade:</b> É o processo de testar individualmente as menores partes testáveis de um determinado código [], ou seja, é um teste de mais baixo nível de abstração. Sua escolha vem pela típica técnica usada (<i>white box</i>), esses testes facilitam também a depuração de código, permite paralelismo e como já é um código finalizado, e esse tipo geralmente é feito ao término da elaboração, é interessante realizar esse nível afim de simular o término do projeto.</p>
 
