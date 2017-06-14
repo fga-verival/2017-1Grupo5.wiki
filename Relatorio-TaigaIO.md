@@ -26,11 +26,19 @@ _______________________________
 
 ## 1.1 Área de negócios
 
-<p align="justify">&emsp;&emsp; </p>
+<p align="justify">&emsp;&emsp;Este software é uma aplicação de gerenciamento de projetos que lida desde projetos simples a complexos, de iniciantes a desenvolvedores.
+Conta com um design simples, faz uso do modelo Kanban ou Scrum, ou ambos. Backlogs são exibidos como uma lista de execução de todos os recursos e Histórias de usuário adicionadas ao projeto. Além de ainda integrar funções de videoconferência com o uso de serviços de terceiros.</p>
 
 ## 1.2 Módulos do software
 
-<p align="justify">&emsp;&emsp; </p>
+<p align="justify"><i>Taiga</i> é composta por dois componentes: <i>taiga-front</i> e <i>taiga-back</i>.</p>
+
+* <b>Taiga-front</b> tem o código relacionado à frente criado com angularjs e coffeescript . Ele pode ser executado em qualquer servidor de arquivos estático como nginx.
+
+* <b>Taiga-back</b> tem o código relacionado ao backend composto por uma API, criada usando o django e o python3.
+
+<p align="justify"><i>Taiga</i> tem alguns outros módulos, mas eles são opcionais.</p>
+
 
 ## 1.3 Conteúdo funcional do software
 
