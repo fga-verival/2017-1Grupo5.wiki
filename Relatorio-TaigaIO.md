@@ -146,10 +146,10 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 
 Para uso do PyTest, necessita-se de alguns pré-requisitos que serão listados abaixo:
 
-Pythons: Python 2.6,2.7,3.3,3.4,3.5, Jython, PyPy-2.3
-Platforms: Unix/Posix and Windows
-PyPI package name: pytest
-dependencies: py, colorama (Windows), argparse (py26).
+* Pythons: Python 2.6,2.7,3.3,3.4,3.5, Jython, PyPy-2.3
+* Platforms: Unix/Posix and Windows
+* PyPI package name: pytest
+* Dependencies: py, colorama (Windows), argparse (py26).
 
 Com os pré-requisitos estabelecidos, deve-se instalar da seguinte maneira:
 
