@@ -163,3 +163,15 @@ Para verificar se obteve êxito no instalação, digite o seguinte seguinte coma
 $ pytest --version
 This is pytest version 3.x.y, imported from $PYTHON_PREFIX/lib/python3.5/site-packages/pytest.py
 ```
+
+Criando o primeiro teste de exemplo com o PyTest:
+
+```python
+# conteudo do teste_exemplo.py
+def func(x):
+    return x + 1
+
+def test_answer():
+    assert func(3) == 5
+```
+
