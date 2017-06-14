@@ -1,0 +1,61 @@
+[1. Software](#1-software)
+>[1.1 Área de negócios](#11-área-de-negócios)
+
+>[1.2 Módulos do software](#12-módulos-do-software)
+
+>[1.3 Conteúdo funcional do software](#13-conteúdo-funcional-do-software)
+
+>[1.4 Funcionalidade escolhida](#14-funcionalidade-escolhida)
+
+[2. Estratégia de Testes]()
+>[2.1 Níveis de Testes]()
+
+>[2.2 Tipos de testes]()
+
+>[2.3 Técnicas]()
+
+>[2.4 Ferramentas Usadas]()
+
+# 2. Estratégia de Testes
+<p align="justify">&emsp;&emsp;Segundo a funpar, a etapa de definição de estratégia para testes em um projeto descreve a abordagem ou metodologia geral e os objetivos das atividades de teste vinculadas à esse processo. Como também é passado no material de apoio da disciplina de Ver&Val, aqui são incluidos os níveis de teste que devem ser abordados, os tipos de teste que devem ser executados e os métodos ou técnicas escolhidos.</p>
+
+## 2.1 Níveis de Testes
+<p align="justify">&emsp;&emsp;Escolhida como a primeira etapa do planejamento, os níveis de testes envolvem diferentes metodologias que, de acordo o site w3ii, os principais níveis de teste de software são:</p>
+
+* Teste funcional
+* Testes não-funcionais
+
+<p align="justify">&emsp;&emsp;Para o desenvolvimento deste trabalho foram escolhidos os seguintes níveis.</p>
+
+<p align="justify"><b>Teste de Sistema:</b> Teste realizado em cima do sistema finalizado, completo e integrado com banco de dados, hardware, processos etc. Serve para avaliar a
+confiabilidade do software com seus requisitos levantados. Está envolvido em um nível mais alto de abstração.</p>
+
+<p align="justify"><b>Teste de Unidade:</b> É o processo de testar individualmente as menores partes testáveis de um determinado código [], ou seja, é um teste de mais baixo nível de abstração. Sua escolha vem pela típica técnica usada (<i>white box</i>), esses testes facilitam também a depuração de código, permite paralelismo e como já é um código finalizado, e esse tipo geralmente é feito ao término da elaboração, é interessante realizar esse nível afim de simular o término do projeto.</p>
+
+## 2.2 Tipos de Testes
+<p align="justify">&emsp;&emsp;A fim de deixar os objetivos de testes mais centralizados e focados, foram escolhidos os seguintes tipos:</p>
+
+<p align="justify"><b>Testes Funcionais:</b> Esta técnica vem para ajudar a validar as funcionalidade do produto em relação aos requisitos funcionais, onde o principal objetivo é encontrar discrepâncias entre a aplicação do software e seu requisito mais descrito.</p>
+
+<p align="justify"><b>Testes de Segurança:</b> Tem a finalidade de testar a segurança do sistema buscando validar os mais diferentes fluxos e requisições de atividades. Utiliza-se os mais diversos papéis, perfis, permissões, para navegar no sistema.</p>
+
+## 2.3 Técnicas
+
+<p align="justify">&emsp;&emsp;Cada nível escolhido atende sua própria técnica de teste que são as seguintes:</p>
+
+<p align="justify"><b>Testes de Caixa-Preta:</b> Seu objetivo é testar todas as entradas e saídas desejadas. Não se está preocupado com o código, cada saída indesejada é visto como um erro.</p>
+
+<p align="justify"><b>Testes de Caixa-Branca:</b> O objetivo é testar o código. Às vezes, existem partes do código que nunca foram testadas.</p>
+
+## 2.4 Ferramentas
+
+<p align="justify">&emsp;&emsp;</p>
+
+# 3. Ambiente de Testes
+
+<p align="justify">&emsp;&emsp;As descrições abaixo fornecem dados para a preparação do ambiente de execução dos testes estabelecendo toda a infraestrutura do processo. Todo o ambiente é virtual e baseado nas máquinas dos integrantes da equipe.</p>
+
+| Sistemas |  Versões  |
+|:--------:|:---------:|
+|  Ubuntu  | 16.04 LTS |
+|   MACOS  |     Sierra     |
