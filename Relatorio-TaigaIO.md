@@ -197,3 +197,24 @@ E        +  where 4 = func(3)
 test_sample.py:5: AssertionError
 ======= 1 failed in 0.12 seconds ========
 ```
+
+## 3.2 Model Mommy
+
+Após instalar a dependência no projeto, deve-se importar o Model Mommy na sua classe a ser testada
+
+```python
+from model_mommy import mommy
+```
+
+Para fazer o Mock no seu teste, deve-se utilizar o seguinte passo, de acordo com o seu contexto:
+
+```python
+mommy.make(Protocolo, numero='76', ano='2016', anulado=False)
+```
+
+# 4. Plano de Testes
+
+Os roteiros de testes encontram-se no link abaixo:
+
+https://docs.google.com/document/d/1WIXhff8yfjamik6yYNvb2SdyZqcxMgpumcZyegXG4OI/edit?usp=sharing
+
