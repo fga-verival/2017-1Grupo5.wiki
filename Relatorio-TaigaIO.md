@@ -74,6 +74,7 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 ## 2.4 Ferramentas
 
 <p align="justify">&emsp;&emsp; Foram escolhidas duas ferramentas para execução e auxílio nos testes propostos:</p>
+
 ### 2.4.1 PyTest
 
 <p align="justify">&emsp;&emsp;O PyTest é um framework que de testes focado em aplicações desenvolvidas em Python, mas com suporte a diversas plataformas. Ele facilita a criação de testes mais simples, ou até mesmo testes funcionais mais complexos, abrangendo em seu suporte uma alta variedade de testes diferentes.</p>
