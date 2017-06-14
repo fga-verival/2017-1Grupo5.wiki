@@ -77,7 +77,23 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 
 ### 2.4.1 PyTest
 
-<p align="justify">&emsp;&emsp;O PyTest é um framework que de testes focado em aplicações desenvolvidas em Python, mas com suporte a diversas plataformas. Ele facilita a criação de testes mais simples, ou até mesmo testes funcionais mais complexos, abrangendo em seu suporte uma alta variedade de testes diferentes.</p>
+<p align="justify">&emsp;&emsp;O PyTest é um framework que de testes focado em aplicações desenvolvidas em Python, mas com suporte a diversas plataformas. Ele facilita a criação de testes mais simples, ou até mesmo testes funcionais mais complexos, abrangendo em seu suporte uma alta variedade de testes diferentes. Abaixo estão algumas funcionalidades que o PyTest suporta:</p>
+
+* Executar testes criados nativamente no Django
+* Testes Unitários
+  * Assertivas sobre resultados esperados
+  * Assertivas sobre erros esperados
+  * Assertivas comparativas
+* Testes de Interface
+  * Cenários e recursos
+  * Simulação de Cliente
+* Mock
+* Criação de Arquivos Temporários
+* Suporte para Teste de API
+* Suporte ao JUnit
+
+<p align="justify">O Django, que é a base do backend do Taiga, também oferece suporte para testes, mas sua arquitetura está muito restrita ao ambiente de desenvolvedor. A escolha do PyTest foi devido a facilidade de uso,
+ onde esta restrição não se aplica e é possível simular o uso de um usuário comum na aplicação.</p>
 
 ### 2.4.2 Model Mommy
 
