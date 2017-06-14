@@ -92,7 +92,7 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 * Suporte para Teste de API
 * Suporte ao JUnit
 
-<p align="justify">O Django, que é a base do backend do Taiga, também oferece suporte para testes, mas sua arquitetura está muito restrita ao ambiente de desenvolvedor. A escolha do PyTest foi devido a facilidade de uso,
+<p align="justify">&emsp;&emsp;O Django, que é a base do backend do Taiga, também oferece suporte para testes, mas sua arquitetura está muito restrita ao ambiente de desenvolvedor. A escolha do PyTest foi devido a facilidade de uso,
  onde esta restrição não se aplica e é possível simular o uso de um usuário comum na aplicação.</p>
 
 ### 2.4.2 Model Mommy
