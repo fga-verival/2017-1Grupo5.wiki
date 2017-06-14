@@ -105,6 +105,10 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 
 ### 2.4.2 Model Mommy
 
+<p align="justify">&emsp;&emsp;O Model Mommy é um framework para Django que tem o intuito de otimizar os testes, facilitando-os em alguns aspectos.</p>
+<p align="justify">&emsp;&emsp;A funcionalidade usada foi a criação de Mock, que proporciona os desenvolvedor a criação de objetos com apenas uma linha de código.</p>
+<p align="justify">&emsp;&emsp;O PyTest tem suporte ao Mock, mas não é tão trivial de ser desenvolvido, por isso o Model Mommy foi escolhido.</p>
+
 # 3. Ambiente de Testes
 
 <p align="justify">&emsp;&emsp;As descrições abaixo fornecem dados para a preparação do ambiente de execução dos testes estabelecendo toda a infraestrutura do processo. Todo o ambiente é virtual e baseado nas máquinas dos integrantes da equipe.</p>
