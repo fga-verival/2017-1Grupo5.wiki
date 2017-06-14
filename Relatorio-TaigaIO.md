@@ -20,7 +20,9 @@ _______________________________
 
 # 1. Software
 
-<p align="justify">&emsp;&emsp;Livre. Código aberto. Poderoso. Taiga é uma plataforma de gerenciamento de projetos para iniciantes e desenvolvedores e designers ágeis que querem uma ferramenta simples e bonita que torne o trabalho realmente agradável.</p>
+![22675_423375](https://user-images.githubusercontent.com/15203823/27137447-5bb5b0e2-50f4-11e7-96a5-aaee9694a34a.jpg)
+
+<p align="justify">&emsp;&emsp;Livre. Código aberto. **Taiga** (https://taiga.io/) é uma plataforma de gerenciamento de projetos para iniciantes e desenvolvedores e designers ágeis que querem uma ferramenta simples e bonita que torne o trabalho realmente agradável.</p>
 
 ## 1.1 Área de negócios
 
