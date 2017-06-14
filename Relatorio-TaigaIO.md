@@ -211,9 +211,13 @@ Para fazer o Mock no seu teste, deve-se utilizar o seguinte passo, de acordo com
 mommy.make(Protocolo, numero='76', ano='2016', anulado=False)
 ```
 
-# 4. Plano de Testes
+# 4. Casos de Uso e Plano de Testes
 
-O roteiro de testes encontra-se no link abaixo:
+Os Casos de Uso criados encontram-se no link abaixo:
+
+https://drive.google.com/drive/folders/0B3ZTtbwuGOFrRl9odmFTbzlLejg?usp=sharing
+
+O Roteiro de Testes encontra-se no link abaixo:
 
 https://docs.google.com/document/d/1WIXhff8yfjamik6yYNvb2SdyZqcxMgpumcZyegXG4OI/edit?usp=sharing
 
