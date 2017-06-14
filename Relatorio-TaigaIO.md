@@ -175,6 +175,8 @@ def test_answer():
     assert func(3) == 5
 ```
 
+Quando executado o comando "pytest", no nosso exemplo, deve-se assinalar que houve um erro no teste
+
 ```bash
 $ pytest
 ======= test session starts ========
