@@ -42,11 +42,35 @@ Conta com um design simples, faz uso do modelo Kanban ou Scrum, ou ambos. Backlo
 
 ## 1.3 Conteúdo funcional do software
 
-<p align="justify">&emsp;&emsp; </p>
+* <b>Issues:</b> Manter uma lista dos problemas e aprimoramentos que compõem seu projeto. Classificá-los e atribui-os a pessoa certa para corrigir ou monitorar cada questão.
+
+* <b>Wiki:</b> Espaço para a documentação do seu projeto. Adicionar páginas do wiki, editá-las diretamente no seu navegador e fazer upload de conteúdo para que todos da equipe tenham a documentação necessária.
+
+* <b>Tasks:</b> Uma tarefa (task) comunica a necessidade de fazer algum trabalho. Os membros da equipe podem criar e definir tarefas para representar o trabalho necessário para realizar uma história de usuário.
+
+* <b>Team:</b> Sua equipe (team) e uma pequena página de gamificação para aprender quem e como a equipe está compartilhando as tarefas do projeto.
+
+* <b>Integrations:</b> Taiga é só uma parte usada para gerenciar o projeto e ela foi desenvolvida para tornar fácil a conexão com outras ferramentas.
+
+* <b>Social Management:</b> Com a gestão social do Taiga é possível ajudar outras equipes a criar o melhor roteiro para seu projeto, seguir seu trabalho e ter acesso ao caminho completo do projeto em seus cronogramas públicos.
+
+* <b>API:</b> Taiga possui uma API REST completa (a usada pelo aplicativo da Web).
+
+* <b>Plugins:</b> A Taiga suporta a inclusão de plugins, cada um possui sua própria documentação e repositório. Os plugins atualmente suportados são:
+  * taiga-github-auth : GitHub Auth plugin
+  * taiga-contrib-hipchat : HipChat integration plugin
+  * taiga-contrib-letschat : Lets Chat integration plugin
+  * taiga-contrib-slack : Slack integration plugin
+
 
 ## 1.4 Funcionalidade escolhida
 
-<p align="justify">&emsp;&emsp; </p>
+<p align="justify">&emsp;&emsp;A funcionalidade escolhida foi a de criar/manter projeto, ela inclui:</p>
+
+* Criar projeto (<i>Scrum</i> ou <i>Kanban</i>), 
+* Criar, editar e deletar <i>issue</i> (<i>Scrum</i>), 
+* Criar, editar e deletar US (<i>Scrum</i>), 
+* Criar, editar e deletar US (<i>Kanban</i>).
 
 # 2. Estratégia de Testes
 <p align="justify">&emsp;&emsp;Segundo a funpar, a etapa de definição de estratégia para testes em um projeto descreve a abordagem ou metodologia geral e os objetivos das atividades de teste vinculadas à esse processo. Como também é passado no material de apoio da disciplina de Ver&Val, aqui são incluidos os níveis de teste que devem ser abordados, os tipos de teste que devem ser executados e os métodos ou técnicas escolhidos.</p>
@@ -117,3 +141,26 @@ confiabilidade do software com seus requisitos levantados. Está envolvido em um
 |:--------:|:---------:|
 |  Ubuntu  | 16.04 LTS |
 |   MACOS  |     Sierra     |
+
+## 3.1 PyTest
+
+Para uso do PyTest, necessita-se de alguns pré-requisitos que serão listados abaixo:
+
+Pythons: Python 2.6,2.7,3.3,3.4,3.5, Jython, PyPy-2.3
+Platforms: Unix/Posix and Windows
+PyPI package name: pytest
+dependencies: py, colorama (Windows), argparse (py26).
+
+Com os pré-requisitos estabelecidos, deve-se instalar da seguinte maneira:
+
+bash
+  pip install -U pytest
+
+
+Para verificar se obteve êxito no instalação, digite o seguinte seguinte comando:
+
+bash
+$ pytest --version
+This is pytest version 3.x.y, imported from $PYTHON_PREFIX/lib/python3.5/site-packages/pytest.py
+ 
+
