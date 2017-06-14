@@ -16,6 +16,28 @@
 
 >[2.4 Ferramentas Usadas]()
 
+_______________________________
+
+# 1. Software
+
+<p align="justify">&emsp;&emsp;Livre. Código aberto. Poderoso. Taiga é uma plataforma de gerenciamento de projetos para iniciantes e desenvolvedores e designers ágeis que querem uma ferramenta simples e bonita que torne o trabalho realmente agradável.</p>
+
+## 1.1 Área de negócios
+
+<p align="justify">&emsp;&emsp; </p>
+
+## 1.2 Módulos do software
+
+<p align="justify">&emsp;&emsp; </p>
+
+## 1.3 Conteúdo funcional do software
+
+<p align="justify">&emsp;&emsp; </p>
+
+## 1.4 Funcionalidade escolhida
+
+<p align="justify">&emsp;&emsp; </p>
+
 # 2. Estratégia de Testes
 <p align="justify">&emsp;&emsp;Segundo a funpar, a etapa de definição de estratégia para testes em um projeto descreve a abordagem ou metodologia geral e os objetivos das atividades de teste vinculadas à esse processo. Como também é passado no material de apoio da disciplina de Ver&Val, aqui são incluidos os níveis de teste que devem ser abordados, os tipos de teste que devem ser executados e os métodos ou técnicas escolhidos.</p>
 
