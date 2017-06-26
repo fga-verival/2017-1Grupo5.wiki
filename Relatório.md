@@ -36,7 +36,7 @@
 [6. Referência Bibliográfica](#6-referência-bibliográfica)
 
 # 1. Introdução
-<p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está em acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
+<p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está de acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
 
 * Funcionalidade;
 * Usabilidade;
@@ -52,7 +52,7 @@
 <p align="justify">&emsp;&emsp;A fim de seguir a proposta citada no paragrafo anterior, este documento tem como objetivo criar um roteiro de métricas de desempenho a serem medidas em uma aplicação desenvolvida em Ruby on Rails.</p>
 
 ## 1.2 Visão Geral
-<p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finzaliando este documento, será apresentado os resultados esperados pelo time.</p>
+<p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finalizando este documento, será apresentado os resultados esperados pelo time.</p>
 
 # 2. Tema
 <p align="justify">&emsp;&emsp;Este tópico tem o intuito de descrver o tema escolhido para elaboração do artigo e seus problemas. Será detalhada a proposta de solução e as técnicas e ferramentas que serão usadas para seguir o projeto com sucesso.</p>
