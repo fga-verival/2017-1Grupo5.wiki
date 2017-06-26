@@ -1,5 +1,6 @@
 # Projeto Final
 - [[Relatório]]
+- [[Trabalho Final T2]]
 
 # Cruzada Gama
 - [Relatório Final](https://github.com/fga-verival/2017-1Grupo5/wiki/Cruzada-Gama)
