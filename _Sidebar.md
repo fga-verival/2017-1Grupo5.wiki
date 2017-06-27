@@ -1,5 +1,5 @@
 # Projeto Final
-- [[Relatório]]
+- [[Plano Organizacional]]
 - [[Trabalho Final T2]]
 
 # Cruzadas
