@@ -1,4 +1,33 @@
-## FLUXO PRINCIPAL - REGISTRO DE CONTA
+##  Índice
+
+[1. Fluxo Principal - Registro de Conta](#1-fluxo-principal---registro-de-conta)
+
+[2. Fluxo Alternativo - E-mail Existente - Registro de Conta](#2-fluxo-alternativo---e-mail-existente---registro-de-conta)
+
+[3. Fluxo Alternativo - Match de Senhas - Registro de Conta](#3-fluxo-alternativo---match-de-senhas---registro-de-conta)
+
+[4. Fluxo Alternativo - Dados em Branco - Registro de Conta](#4-fluxo-alternativo---dados-em-branco---registro-de-conta)
+
+[5. Fluxo Alternativo - Senhas Incorretas - Registro de Conta](#5-fluxo-alternativo---senhas-incorretas---registro-de-conta)
+
+[6. Fluxo Principal - Login de Usuário - Login Correto](#6-fluxo-principal---login-de-usuário---login-correto)
+
+[7. Fluxo Alternativo - Login de Usuário - E-mail Inválido](#7-fluxo-alternativo---login-de-usuário---e-mail-inválido)
+
+[8. Fluxo Alternativo - Login de Usuário - Senha Inválida](#8-fluxo-alternativo---login-de-usuário---senha-inválida)
+
+[9. Fluxo Principal - Login de Usuário - Carga](#9-fluxo-principal---login-de-usuário---carga)
+
+[10. Fluxo Principal - Login de Usuário - Stress](#10-fluxo-principal---login-de-usuário---stress)
+
+[11. Fluxo Principal - Login de Usuário - Performance](#11-fluxo-principal---login-de-usuário---performance)
+
+
+----
+<br>
+
+
+## 1. FLUXO PRINCIPAL - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -59,7 +88,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - E-MAIL EXISTENTE - REGISTRO DE CONTA
+## 2. FLUXO ALTERNATIVO - E-MAIL EXISTENTE - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -120,7 +149,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - MATCH DE SENHAS - REGISTRO DE CONTA
+## 3. FLUXO ALTERNATIVO - MATCH DE SENHAS - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -181,7 +210,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - DADOS EM BRANCO - REGISTRO DE CONTA
+## 4. FLUXO ALTERNATIVO - DADOS EM BRANCO - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -242,7 +271,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - SENHAS INCORRETAS - REGISTRO DE CONTA 
+## 5. FLUXO ALTERNATIVO - SENHAS INCORRETAS - REGISTRO DE CONTA 
 
 <table class="tg">
   <tr>
@@ -303,7 +332,7 @@
   </tr>
 </table>
 
-## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - LOGIN CORRETO
+## 6. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - LOGIN CORRETO
 
 <table class="tg">
   <tr>
@@ -364,7 +393,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
+## 7. FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
 
 <table class="tg">
   <tr>
@@ -417,7 +446,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Resultados esperados</b></td>
-    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<b>2. O sistema identifica a existência de dados incorretos;<br>3. O sistema inviabiliza o login;<br>4. O sistema mostra a mensagem de erro.</td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a existência de dados incorretos;<br>3. O sistema inviabiliza o login;<br>4. O sistema mostra a mensagem de erro.</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
@@ -425,7 +454,7 @@
   </tr>
 </table>
 
-## FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
+## 8. FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
 
 <table class="tg">
   <tr>
@@ -486,7 +515,7 @@
   </tr>
 </table>
 
-## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - CARGA
+## 9. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - CARGA
 
 <table class="tg">
   <tr>
@@ -547,7 +576,7 @@
   </tr>
 </table>
 
-## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - STRESS
+## 10. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - STRESS
 
 <table class="tg">
   <tr>
@@ -608,7 +637,7 @@
   </tr>
 </table>
 
-## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - PERFORMANCE
+## 11. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - PERFORMANCE
 
 <table class="tg">
   <tr>
