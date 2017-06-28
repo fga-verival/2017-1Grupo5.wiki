@@ -93,8 +93,8 @@
   * Dados utilizando as métricas:
 
 LoginTest#test_login_user (1.06 sec warmup)
-           wall_time: 111 ms
-              memory: 0 Bytes
-        process_time: 122 ms
-             objects: 9,040
+wall_time: 111 ms
+memory: 0 Bytes
+process_time: 122 ms
+objects: 9,040
 
