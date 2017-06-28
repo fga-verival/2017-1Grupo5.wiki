@@ -95,7 +95,7 @@
 <p align="justify"> &emsp;&emsp;É uma técnica bem simples que tem o intuito de criar um lista do pontos que devem ser atendidos sobre determinado assunto. Durante a realização do processo de trabalho em que está sendo usado essa técnica, deve-se definir um indivíduo para verificar se tais pontos foram passados durante a verificação dos testes. Segue link da página do <a href=”https://github.com/fga-verival/2017-1Grupo5/wiki/Checklist”>Checklist</a>.</p>
 
 ### 2.4.3. Casos de Testes
-<p align="justify"> &emsp;&emsp;A fim de relacionar os níveis e tipos de testes com técnicas e faixas de resultados esperados, foi realizada a descrição dos casos de testes dentro dos 4 tipos definidos neste documento, carga, stress, performance e funcionalidade. Cada caso será analisado usando do Checklist. Segue o link para os casos descritos Casos de testes <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Descri%C3%A7%C3%A3o-de-Caso-de-Teste">Casos de Testes</a>.</p>
+<p align="justify"> &emsp;&emsp;A fim de relacionar os níveis e tipos de testes com técnicas e faixas de resultados esperados, foi realizada a descrição dos casos de testes dentro dos 4 tipos definidos neste documento, carga, stress, performance e funcionalidade. Cada caso será analisado usando do Checklist. Segue o link para os casos descritos <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Descri%C3%A7%C3%A3o-de-Caso-de-Teste">Casos de Testes</a>.</p>
 
 # 3. Ambiente de Testes
 
