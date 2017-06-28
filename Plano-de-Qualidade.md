@@ -35,6 +35,7 @@
 <p align="justify">&emsp;&emsp; O PSM pode ser dividido em três níveis: Categorias de Informação, Conceitos Mensuráveis e Medidas de Software. Sendo assim, ele organiza as necessidades de informação através dos atributos do produto ou do processo a serem medidos (BURGOS, 2009). Portanto, a utilização desta abordagem é mais adequada para projetos ainda em nível de desenvolvimento.</p>
 
 # 3. Ferramentas
+Ferramentas de teste podem ser encontradas em: [Plano de teste](https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-de-Teste)
 
 ## 3.1 
 <p align="justify">&emsp;&emsp;.</p>
