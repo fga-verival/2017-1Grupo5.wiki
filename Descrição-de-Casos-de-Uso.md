@@ -98,7 +98,6 @@
 <p align="justify"> &emsp;&emsp;&emsp;&emsp; 4.3. O sistema mostra uma mensagem de erro.</p>
 
 --------------
-<br>
 
 # US02 - Login
 
