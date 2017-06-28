@@ -119,15 +119,15 @@
 
 | US |      Descrição     |  Pontuação |
 |----|:-----------------------------------------------------------------------------------------------------:|--:|
-| 01 |  Eu, como usuário, desejo logar e deslogar no sistema.       | - |
-| 02 |  Eu, como usuário, quero manter serviços básicos em cima de um aspecto do sistema. Ex: criar, editar e deletar algum objeto.| - |
+| 02 | Eu, como usuário, desejo me registrar no sistema.| - |
+| 02 |  Eu, como usuário, desejo logar e deslogar no sistema.| - |
 
 ## Critérios de Aceitação
 * US01
+   * Validação de entradas de registro;
+* US02
    * Validação de acesso via email e senha;
    * Acesso gratuito;
-* US02
-   * Poder manipular a forma de criar, editar e deletar um objeto do sistema;
 
 ## Benchmarking Testing
 O teste de benchmarking funciona por meio de referências dadas para medir a performance, no caso do projeto, as referências serão a partir dos requisitos não funcionais. 
