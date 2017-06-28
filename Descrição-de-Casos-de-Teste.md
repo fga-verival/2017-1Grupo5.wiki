@@ -12,7 +12,7 @@
 
 [6. Fluxo Principal - Login de Usuário - Login Correto](#6-fluxo-principal---login-de-usuário---login-correto)
 
-[7. Fluxo de Exceção - Login de Usuário - E-mail Inválido](#7-fluxo-alternativo---login-de-usuário---e-mail-inválido)
+[7. Fluxo de Exceção - Login de Usuário - E-mail Inválido](#7-fluxo-de-exceção---login-de-usuário---e-mail-inválido)
 
 [8. Fluxo de Exceção - Login de Usuário - Senha Inválida](#8-fluxo-de-exceção---login-de-usuário---senha-inválida)
 
@@ -27,7 +27,7 @@
 <br>
 
 
-## 1. FLUXO PRINCIPAL - REGISTRO DE CONTA
+## 1. Fluxo Principal - Registro de Conta
 
 <table class="tg">
   <tr>
@@ -88,7 +88,7 @@
   </tr>
 </table>
 
-## 2. FLUXO DE EXCEÇÃO - E-MAIL EXISTENTE - REGISTRO DE CONTA
+## 2. Fluxo de Exceção - E-mail Existente - Registro de Conta
 
 <table class="tg">
   <tr>
@@ -149,7 +149,7 @@
   </tr>
 </table>
 
-## 3. FLUXO DE EXCEÇÃO - MATCH DE SENHAS - REGISTRO DE CONTA
+## 3. Fluxo de Exceção - Match de Senhas - Registro de Conta
 
 <table class="tg">
   <tr>
@@ -210,7 +210,7 @@
   </tr>
 </table>
 
-## 4. FLUXO DE EXCEÇÃO - DADOS EM BRANCO - REGISTRO DE CONTA
+## 4. Fluxo de Exceção - Dados em Branco - Registro de Conta
 
 <table class="tg">
   <tr>
@@ -271,7 +271,7 @@
   </tr>
 </table>
 
-## 5. FLUXO DE EXCEÇÃO - SENHAS INCORRETAS - REGISTRO DE CONTA 
+## 5. Fluxo de Exceção - Senhas Incorretas - Registro de Conta
 
 <table class="tg">
   <tr>
@@ -332,7 +332,7 @@
   </tr>
 </table>
 
-## 6. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - LOGIN CORRETO
+## 6. Fluxo Principal - Login de Usuário - Login Correto
 
 <table class="tg">
   <tr>
@@ -393,7 +393,7 @@
   </tr>
 </table>
 
-## 7. FLUXO DE EXCEÇÃO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
+## 7. Fluxo de Exceção - Login de Usuário - E-mail Inválido
 
 <table class="tg">
   <tr>
@@ -454,7 +454,7 @@
   </tr>
 </table>
 
-## 8. FLUXO DE EXCEÇÃO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
+## 8. Fluxo de Exceção - Login de Usuário - Senha Inválida
 
 <table class="tg">
   <tr>
@@ -515,7 +515,7 @@
   </tr>
 </table>
 
-## 9. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - CARGA
+## 9. Fluxo Principal - Login de Usuário - Carga
 
 <table class="tg">
   <tr>
@@ -576,7 +576,7 @@
   </tr>
 </table>
 
-## 10. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - STRESS
+## 10. Fluxo Principal - Login de Usuário - Stress
 
 <table class="tg">
   <tr>
@@ -637,7 +637,7 @@
   </tr>
 </table>
 
-## 11. FLUXO PRINCIPAL - LOGIN DE USUÁRIO - PERFORMANCE
+## 11. Fluxo Principal - Login de Usuário - Performance
 
 <table class="tg">
   <tr>
