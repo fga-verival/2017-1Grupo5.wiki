@@ -84,14 +84,17 @@
 <p align="justify"> &emsp;&emsp;A definição de teste em caixa-preta é para tanto teste funcional e não funcional, onde o segundo está preocupado em examinar o quão bem o sistema faz o que deve fazer. Portanto, para testes de performance utilizaremos as funcionalidades de login, adicionar postagem e comentários no <i>software</i> <i>Socify</i>.</p>
 
 ## 2.4. Ferramentas
-<p align="justify"> &emsp;&emsp;A fim de englobar todos os tipos de teste e objetivos de trabalhos definidos, foram escolhidas 2 ferramentas, <i>Checklist</i> e o <i>Ruby Prof com Rails Perftest</i> para auxílio e execução dos testes e o <i>Checklist</i> também terá participação no apoio para verificar as imposições dos casos testes descritos.</p>
+<p align="justify"> &emsp;&emsp;A fim de englobar todos os tipos de teste e objetivos de trabalhos definidos, foram escolhidas 3 ferramentas, <i>Checklist</i>, <i>Siege</i> e o <i>Ruby Prof com Rails Perftest</i> para auxílio e execução dos testes, sendo que o <i>Checklist</i> também terá participação no apoio para verificar as imposições dos casos testes descritos.</p>
 
 ### 2.4.1. Ruby Prof e Rails Perftest
 <p align="justify"> &emsp;&emsp;Houve a associação de duas gems (empacotamento de frameworks para a linguagem ruby). Rails Perftest é a responsável por conseguir executar os testes de performance, era uma gem que fazia parte do core do Ruby on Rails, mas que se separou a partir da versão 4.</p>
 
 <p align="justify"> &emsp;&emsp;Para que o Perftest consiga ser executado, é necessário conhecer o interpretador. Sendo o interpretador MRI, a associação com o Ruby Prof é obrigatória para que os testes sejam executados sem problemas.</p>
 
-### 2.4.2. Checklist
+### 2.4.2. Siege
+<p align="justify"> &emsp;&emsp;O Siege é um <i>command line tool</i> open source utilizado para simular requisições feitas por vários usuários em determinadas URLs. Além de simular, ele gera várias estatísticas sobre os dados gerados pelas requisições. Pode ser acessado em: <a href="https://github.com/JoeDog/siege">Siege Github</a> </p>
+
+### 2.4.3. Checklist
 <p align="justify"> &emsp;&emsp;É uma técnica bem simples que tem o intuito de criar um lista do pontos que devem ser atendidos sobre determinado assunto. Durante a realização do processo de trabalho em que está sendo usado essa técnica, deve-se definir um indivíduo para verificar se tais pontos foram passados durante a verificação dos testes. Segue link da página do <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Checklist">Checklist</a>.</p>
 
 ### 2.4.3. Casos de Testes
