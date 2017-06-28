@@ -2,6 +2,8 @@
 - [[Plano Organizacional]]
 - [[Trabalho Final T2]]
 - [[Checklist]]
+- [[Descrição de Caso de Teste]]
+- [[Plano de Teste]]
 
 # Cruzadas
 - [Cruzada Gama - Revisões Técnicas](https://github.com/fga-verival/2017-1Grupo5/wiki/Cruzada-Gama)
