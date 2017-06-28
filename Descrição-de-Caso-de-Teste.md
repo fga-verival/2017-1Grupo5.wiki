@@ -1,0 +1,304 @@
+## FLUXO PRINCIPAL - REGISTRO DE CONTA
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de criação de conta.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a criação de contas dentro do sistema.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de registro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de confirmação de cadastro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator cria uma conta, preenchendo os campos com dados válidos</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário; <br>2. O sistema busca na base de dados pela chave de cadastro (e-mail), para verificar a existência dessa chave, a fim de evitar duplicações; <br>3. O sistema envia uma mensagem de cadastro realizado para o usuário; <br>4. O sistema envia um e-mail de confirmação de conta para o e-mail do registro da conta; <br>5. Com o usuário validando o registro por meio do e-mail, o sistema salva os dados do registro na base de dados; <br>6. Ao final desse fluxo, o sistema deve disponibilizar a conta para realizar login</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - E-MAIL EXISTENTE - REGISTRO DE CONTA
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de criação de conta inválida - e-mail.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a criação de contas inválidas por meio da duplicidade do e-mail.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de registro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de erro de e-mail já utilizado</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator cria uma conta, preenchendo os campos com dados válidos, mas com um e-mail já existente na base de dados.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a duplicidade da chave primária do registro;<br>3. O sistema envia uma mensagem de erro ao usuário, identificando o erro de duplicidade do e-mail;<br>4. O sistema impede a criação da conta.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - MATCH DE SENHAS - REGISTRO DE CONTA
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv">Descrição</td>
+    <td class="tg-031e">Teste de criação de conta (senhas incorretas).</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Objetivo</td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a criação de contas provendo a senha e confirmação de senha divergentes.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Requisito</td>
+    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Foco de Qualidade</td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Nível</td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Tipo</td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Técnica</td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Ambiente</td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Responsáveis</td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Pré-condições</td>
+    <td class="tg-031e">O ator deve estar na tela de registro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Pós-condições</td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de erro de senha e confirmação de senha incorretos.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Procedimento básico</td>
+    <td class="tg-031e">O ator cria uma conta, preenchendo os campos com dados válidos, mas a senha e sua confirmação divergentes.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Resultados esperados</td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a divergência entre as senhas;<br>3. O sistema impede o registro da conta, mostrando a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Ponto no Ciclo de Vida</td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - DADOS EM BRANCO - REGISTRO DE CONTA
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de criação de conta (campos em branco).</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a criação de contas com o não preenchimento de campos obrigatórios.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de registro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de erro, mostrando que o campo que está em branco deve ser preenchido.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator cria uma conta, não preenchendo campos obrigatórios</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a não existência de dados nos campos obrigatórios;<br>3. O sistema impede o registro da conta, mostrando a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - SENHAS INCORRETAS - REGISTRO DE CONTA 
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de criação de conta (senhas incorretas).</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a criação de contas provendo a senha e confirmação de senha divergentes.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de registro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de erro de senha e confirmação de senha incorretos.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator cria uma conta, preenchendo os campos com dados válidos, mas a senha e sua confirmação divergentes.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a divergência entre as senhas;<br>3. O sistema impede o registro da conta, mostrando a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
