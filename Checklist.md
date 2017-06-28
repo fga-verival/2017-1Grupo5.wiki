@@ -14,12 +14,12 @@
 
 ### 1.1.1 Fluxo Principal
 
-* [ ] O sistema valida os dados de entrada do usuário
-* [ ] O sistema busca na base de dados pela chave de cadastro (e-mail), para verificar a existência dessa chave, a fim de evitar duplicações;
-* [ ] O sistema envia uma mensagem de cadastro realizado para o usuário;
-* [ ] O sistema envia um e-mail de confirmação de conta para o e-mail do registro da conta;
-* [ ] Com o usuário validando o registro por meio do e-mail, o sistema salva os dados do registro na base de dados;
-* [ ] Ao final desse fluxo, o sistema deve disponibilizar a conta para realizar <i>login</i>
+* [ x ] O sistema valida os dados de entrada do usuário
+* [ x ] O sistema busca na base de dados pela chave de cadastro (e-mail), para verificar a existência dessa chave, a fim de evitar duplicações;
+* [ x ] O sistema envia uma mensagem de cadastro realizado para o usuário;
+* [ x ] O sistema envia um e-mail de confirmação de conta para o e-mail do registro da conta;
+* [ x ] Com o usuário validando o registro por meio do e-mail, o sistema salva os dados do registro na base de dados;
+* [ x ] Ao final desse fluxo, o sistema deve disponibilizar a conta para realizar <i>login</i>
 
 ### 1.1.2 Fluxo Alternativo - email existente
 
@@ -30,9 +30,9 @@
 
 ### 1.1.3 Fluxo Alternativo - <i>match</i> de senhas
 
-* [ ] O sistema valida os dados de entrada do usuário;
-* [ ] O sistema identifica a divergência entre as senhas;
-* [ ] O sistema impede o registro da conta, mostrando a mensagem de erro
+* [ x ] O sistema valida os dados de entrada do usuário;
+* [ x ] O sistema identifica a divergência entre as senhas;
+* [ x ] O sistema impede o registro da conta, mostrando a mensagem de erro
 
 ### 1.1.4 Fluxo Alternativo - dados em branco
 
@@ -42,32 +42,32 @@
 
 ### 1.1.5 Fluxo Alternativo - senhas incorretas
 
-* [ ] O sistema valida os dados de entrada do usuário;
-* [ ] O sistema identifica a divergência entre as senhas;
-* [ ] O sistema impede o registro da conta, mostrando a mensagem de erro
+* [ x ] O sistema valida os dados de entrada do usuário;
+* [ x ] O sistema identifica a divergência entre as senhas;
+* [ x ] O sistema impede o registro da conta, mostrando a mensagem de erro
 
 ## 1.2 Login de usuário
 
 ### 1.2.1 Fluxo Principal
 
-* [ ] O sistema valida os dados de entrada do usuário;
-* [ ] O sistema identifica a existência do usuário na base de dados;
-* [ ] O sistema valida a senha de entrada;
-* [ ] O sistema permite o usuário de logar no mesmo.
+* [ x ] O sistema valida os dados de entrada do usuário;
+* [ x ] O sistema identifica a existência do usuário na base de dados;
+* [ x ] O sistema valida a senha de entrada;
+* [ x ] O sistema permite o usuário de logar no mesmo.
 
 ### 1.2.2 Fluxo Alternativo - email inválido
 
-* [ ] O sistema valida os dados de entrada do usuário;
-* [ ] O sistema identifica a existência de dados incorretos;
-* [ ] O sistema inviabiliza o login;
-* [ ] O sistema mostra a mensagem de erro.
+* [ x ] O sistema valida os dados de entrada do usuário;
+* [ x ] O sistema identifica a existência de dados incorretos;
+* [ x ] O sistema inviabiliza o login;
+* [ x ] O sistema mostra a mensagem de erro.
 
 ### 1.2.2 Fluxo Alternativo - senha inválida
 
-* [ ] O sistema valida os dados de entrada do usuário;
-* [ ] O sistema identifica a existência de dados incorretos;
-* [ ] O sistema inviabiliza o login;
-* [ ] O sistema mostra a mensagem de erro.
+* [ x ] O sistema valida os dados de entrada do usuário;
+* [ x ] O sistema identifica a existência de dados incorretos;
+* [ x ] O sistema inviabiliza o login;
+* [ x ] O sistema mostra a mensagem de erro.
 
 # 2. Testes Não-Funcionais (Login de Usuário)
 
@@ -83,11 +83,17 @@
 
 ## 2.3 Testes de Performance
 
-* [ ] Coleta do tempo de resposta do login.
-* [ ] O usuário entra com os dados válidos de email e senha.
-* [ ] O sistema recebe a requisição de login.
-* [ ] É cronometrado o momento de envio.
-* [ ] O sistema retorna uma resposta para o usuário.
-* [ ] É cronometrado o momento de resposta.
-* [ ] É calculada a diferença nesses momentos de tempo.
+* [ x ] Coleta do tempo de resposta do login.
+* [ x ] O usuário entra com os dados válidos de email e senha.
+* [ x ] O sistema recebe a requisição de login.
+* [ x ] É cronometrado o momento de envio.
+* [ x ] O sistema retorna uma resposta para o usuário.
+* [ x ] É cronometrado o momento de resposta.
+* [ x ] É calculada a diferença nesses momentos de tempo.
+Dados utilizando as métricas:
+LoginTest#test_login_user (1.06 sec warmup)
+           wall_time: 111 ms
+              memory: 0 Bytes
+        process_time: 122 ms
+             objects: 9,040
 
