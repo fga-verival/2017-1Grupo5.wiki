@@ -77,5 +77,5 @@
 
 # 4. Artefatos
 
-* <a href=””>Casos de Uso</a>
-* <a href=”https://github.com/fga-verival/2017-1Grupo5/wiki/Descri%C3%A7%C3%A3o-de-Caso-de-Teste”>Casos de Testes</a>
+* Casos de Uso.
+* <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Descri%C3%A7%C3%A3o-de-Caso-de-Teste">Casos de Testes</a>.
