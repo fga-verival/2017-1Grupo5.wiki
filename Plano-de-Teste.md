@@ -25,7 +25,7 @@
 
 > [2.4. Ferramentas](#24-ferramentas)
 
->> [2.4.1. _Ruby_ _Prof_ e _Rails_ _Perftest_](#241-ruby-prof-e-rails-perftest)
+>> [2.4.1. Ruby Prof e Rails Perftest](#241-ruby-prof-e-rails-perftest)
 
 >> [2.4.2. Checklist](#242-checklist)
 
@@ -92,7 +92,7 @@
 <p align="justify"> &emsp;&emsp;Para que o Perftest consiga ser executado, é necessário conhecer o interpretador. Sendo o interpretador MRI, a associação com o Ruby Prof é obrigatória para que os testes sejam executados sem problemas.</p>
 
 ### 2.4.2. Checklist
-<p align="justify"> &emsp;&emsp;É uma técnica bem simples que tem o intuito de criar um lista do pontos que devem ser atendidos sobre determinado assunto. Durante a realização do processo de trabalho em que está sendo usado essa técnica, deve-se definir um indivíduo para verificar se tais pontos foram passados durante a verificação dos testes. Segue link da página do <a href=”https://github.com/fga-verival/2017-1Grupo5/wiki/Checklist”>Checklist</a>.</p>
+<p align="justify"> &emsp;&emsp;É uma técnica bem simples que tem o intuito de criar um lista do pontos que devem ser atendidos sobre determinado assunto. Durante a realização do processo de trabalho em que está sendo usado essa técnica, deve-se definir um indivíduo para verificar se tais pontos foram passados durante a verificação dos testes. Segue link da página do <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Checklist">Checklist</a>.</p>
 
 ### 2.4.3. Casos de Testes
 <p align="justify"> &emsp;&emsp;A fim de relacionar os níveis e tipos de testes com técnicas e faixas de resultados esperados, foi realizada a descrição dos casos de testes dentro dos 4 tipos definidos neste documento, carga, stress, performance e funcionalidade. Cada caso será analisado usando do Checklist. Segue o link para os casos descritos <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Descri%C3%A7%C3%A3o-de-Caso-de-Teste">Casos de Testes</a>.</p>
