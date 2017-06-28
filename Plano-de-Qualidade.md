@@ -114,9 +114,7 @@ Ferramentas de teste podem ser encontradas em: [Plano de teste](https://github.c
 ## 5.1 Qualidade do produto
 <p align="justify">&emsp;&emsp; O processo a seguir foi definido como forma de avaliar a qualidade das métricas: </p>
 
-[inserir processo]
-
-[explicação das atividades]
+![processo de metricas](https://user-images.githubusercontent.com/18271197/27650470-7431137e-5c0b-11e7-8cf3-a803c790e0a7.png)
 
 ## 5.2 Desempenho do processo
 <p align="justify">&emsp;&emsp; O processo a seguir foi definido como forma de avaliar os artefatos produzidos: </p>
