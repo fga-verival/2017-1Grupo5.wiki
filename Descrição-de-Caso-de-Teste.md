@@ -2,19 +2,19 @@
 
 [1. Fluxo Principal - Registro de Conta](#1-fluxo-principal---registro-de-conta)
 
-[2. Fluxo Alternativo - E-mail Existente - Registro de Conta](#2-fluxo-alternativo---e-mail-existente---registro-de-conta)
+[2. Fluxo de Exceção - E-mail Existente - Registro de Conta](#2-fluxo-de-exceção---e-mail-existente---registro-de-conta)
 
-[3. Fluxo Alternativo - Match de Senhas - Registro de Conta](#3-fluxo-alternativo---match-de-senhas---registro-de-conta)
+[3. Fluxo de Exceção - Match de Senhas - Registro de Conta](#3-fluxo-de-exceção---match-de-senhas---registro-de-conta)
 
-[4. Fluxo Alternativo - Dados em Branco - Registro de Conta](#4-fluxo-alternativo---dados-em-branco---registro-de-conta)
+[4. Fluxo de Exceção - Dados em Branco - Registro de Conta](#4-fluxo-de-exceção---dados-em-branco---registro-de-conta)
 
-[5. Fluxo Alternativo - Senhas Incorretas - Registro de Conta](#5-fluxo-alternativo---senhas-incorretas---registro-de-conta)
+[5. Fluxo de Exceção - Senhas Incorretas - Registro de Conta](#5-fluxo-de-exceção---senhas-incorretas---registro-de-conta)
 
 [6. Fluxo Principal - Login de Usuário - Login Correto](#6-fluxo-principal---login-de-usuário---login-correto)
 
-[7. Fluxo Alternativo - Login de Usuário - E-mail Inválido](#7-fluxo-alternativo---login-de-usuário---e-mail-inválido)
+[7. Fluxo de Exceção - Login de Usuário - E-mail Inválido](#7-fluxo-alternativo---login-de-usuário---e-mail-inválido)
 
-[8. Fluxo Alternativo - Login de Usuário - Senha Inválida](#8-fluxo-alternativo---login-de-usuário---senha-inválida)
+[8. Fluxo de Exceção - Login de Usuário - Senha Inválida](#8-fluxo-de-exceção---login-de-usuário---senha-inválida)
 
 [9. Fluxo Principal - Login de Usuário - Carga](#9-fluxo-principal---login-de-usuário---carga)
 
@@ -88,7 +88,7 @@
   </tr>
 </table>
 
-## 2. FLUXO ALTERNATIVO - E-MAIL EXISTENTE - REGISTRO DE CONTA
+## 2. FLUXO DE EXCEÇÃO - E-MAIL EXISTENTE - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -149,7 +149,7 @@
   </tr>
 </table>
 
-## 3. FLUXO ALTERNATIVO - MATCH DE SENHAS - REGISTRO DE CONTA
+## 3. FLUXO DE EXCEÇÃO - MATCH DE SENHAS - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -210,7 +210,7 @@
   </tr>
 </table>
 
-## 4. FLUXO ALTERNATIVO - DADOS EM BRANCO - REGISTRO DE CONTA
+## 4. FLUXO DE EXCEÇÃO - DADOS EM BRANCO - REGISTRO DE CONTA
 
 <table class="tg">
   <tr>
@@ -271,7 +271,7 @@
   </tr>
 </table>
 
-## 5. FLUXO ALTERNATIVO - SENHAS INCORRETAS - REGISTRO DE CONTA 
+## 5. FLUXO DE EXCEÇÃO - SENHAS INCORRETAS - REGISTRO DE CONTA 
 
 <table class="tg">
   <tr>
@@ -393,7 +393,7 @@
   </tr>
 </table>
 
-## 7. FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
+## 7. FLUXO DE EXCEÇÃO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
 
 <table class="tg">
   <tr>
@@ -454,7 +454,7 @@
   </tr>
 </table>
 
-## 8. FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
+## 8. FLUXO DE EXCEÇÃO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
 
 <table class="tg">
   <tr>
