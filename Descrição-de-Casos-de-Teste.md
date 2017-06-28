@@ -16,11 +16,13 @@
 
 [8. Fluxo de Exceção - Login de Usuário - Senha Inválida](#8-fluxo-de-exceção---login-de-usuário---senha-inválida)
 
-[9. Fluxo Principal - Login de Usuário - Carga](#9-fluxo-principal---login-de-usuário---carga)
+[9. Fluxo de Exceção - Login de Usuário - Dados em Branco](#9-fluxo-de-exceção---login-de-usuário---dados-em-branco)
 
-[10. Fluxo Principal - Login de Usuário - Stress](#10-fluxo-principal---login-de-usuário---stress)
+[10. Fluxo Principal - Login de Usuário - Carga](#10-fluxo-principal---login-de-usuário---carga)
 
-[11. Fluxo Principal - Login de Usuário - Performance](#11-fluxo-principal---login-de-usuário---performance)
+[11. Fluxo Principal - Login de Usuário - Stress](#11-fluxo-principal---login-de-usuário---stress)
+
+[12. Fluxo Principal - Login de Usuário - Performance](#12-fluxo-principal---login-de-usuário---performance)
 
 
 ----
@@ -40,7 +42,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+    <td class="tg-031e">Caso de Uso - Registro de Conta</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
@@ -101,7 +103,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+    <td class="tg-031e">Caso de Uso - Registro de Conta</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
@@ -162,7 +164,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv">Requisito</td>
-    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+    <td class="tg-031e">Caso de Uso - Registro de Conta</td>
   </tr>
   <tr>
     <td class="tg-e3zv">Foco de Qualidade</td>
@@ -223,7 +225,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+    <td class="tg-031e">Caso de Uso - Registro de Conta</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
@@ -284,7 +286,7 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Manter Conta</td>
+    <td class="tg-031e">Caso de Uso - Registro de Conta</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
@@ -336,8 +338,8 @@
 
 <table class="tg">
   <tr>
-    <th class="tg-e3zv"><b>Descrição</b></th>
-    <th class="tg-031e">Teste de login de usuário.</th>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login de usuário.</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Objetivo</b></td>
@@ -515,7 +517,68 @@
   </tr>
 </table>
 
-## 9. Fluxo Principal - Login de Usuário - Carga
+## 9. Fluxo de Exceção - Login de Usuário - Dados em Branco
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login (campos em branco).</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar o login de contas com o não preenchimento de campos obrigatórios.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de login</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar a mensagem de erro, mostrando que o campo que está em branco deve ser preenchido.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator cria uma conta, não preenchendo campos obrigatórios</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a não existência de dados nos campos obrigatórios;<br>3. O sistema impede o login da conta, mostrando a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## 10. Fluxo Principal - Login de Usuário - Carga
 
 <table class="tg">
   <tr>
@@ -528,7 +591,7 @@
   </tr>
   <tr>
     <td class="tg-031e"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Realizar login</td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
   </tr>
   <tr>
     <td class="tg-031e"><b>Foco de Qualidade</b></td>
@@ -576,7 +639,7 @@
   </tr>
 </table>
 
-## 10. Fluxo Principal - Login de Usuário - Stress
+## 11. Fluxo Principal - Login de Usuário - Stress
 
 <table class="tg">
   <tr>
@@ -589,7 +652,7 @@
   </tr>
   <tr>
     <td class="tg-031e"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Realizar login</td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
   </tr>
   <tr>
     <td class="tg-031e"><b>Foco de Qualidade</b></td>
@@ -637,7 +700,7 @@
   </tr>
 </table>
 
-## 11. Fluxo Principal - Login de Usuário - Performance
+## 12. Fluxo Principal - Login de Usuário - Performance
 
 <table class="tg">
   <tr>
@@ -650,7 +713,7 @@
   </tr>
   <tr>
     <td class="tg-031e"><b>Requisito</b></td>
-    <td class="tg-031e">Caso de Uso - Realizar login</td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
   </tr>
   <tr>
     <td class="tg-031e"><b>Foco de Qualidade</b></td>

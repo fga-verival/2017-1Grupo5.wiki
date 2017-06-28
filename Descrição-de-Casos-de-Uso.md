@@ -10,7 +10,7 @@
 
 > [4. Fluxos](#4-fluxos)
 
-[US02 - Login](#us02---login)
+[US02 - Login de Usuário](#us02---login-de-usuário)
 
 > [1. Descrição](#1-descrição)
 
@@ -99,7 +99,7 @@
 
 --------------
 
-# US02 - Login
+# US02 - Login de Usuário
 
 ## 1. Descrição
 
