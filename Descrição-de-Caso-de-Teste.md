@@ -417,10 +417,254 @@
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Resultados esperados</b></td>
-    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;2. O sistema identifica a existência de dados incorretos;3. O sistema inviabiliza o login;4. O sistema mostra a mensagem de erro.</td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<b>2. O sistema identifica a existência de dados incorretos;<br>3. O sistema inviabiliza o login;<br>4. O sistema mostra a mensagem de erro.</td>
   </tr>
   <tr>
     <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - SENHA INVÁLIDA
+
+<table class="tg">
+  <tr>
+    <td class="tg-031e"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login de usuário (senha inválida).</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar se o usuário consegue entrar no sistema sem dados válidos</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de login</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve impedir o login do usuário, mostrando a mensagem de erro</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator preenche os campos incorretamente e tenta realizar o login no sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a existência de dados incorretos;<br>3. O sistema inviabiliza o login;<br>4. O sistema mostra a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - CARGA
+
+<table class="tg">
+  <tr>
+    <td class="tg-031e"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login de usuário.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar a funcionalidade de login do sistema, para o caso de 1000 usuários simultâneos.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Realizar login</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Nível</b></td>
+    <td class="tg-031e">Não Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Responsáveis</b></td>
+    <td class="tg-031e">Wesley</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pré-condições</b></td>
+    <td class="tg-031e">Os atores devem estar na tela principal do sistema, sem terem realizado login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema finalizar a atividade e se manter estável</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Procedimento básico</b></td>
+    <td class="tg-031e">Os atores entram com os dados válidos nos campos de e-mail e senha para realizarem o login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Resultados esperados</b></td>
+    <td class="tg-031e">O sistema deve suportar o total de requisições e responder cada uma sem erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-yw4l">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - STRESS
+
+<table class="tg">
+  <tr>
+    <td class="tg-031e"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login de usuário.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar o ponto de falha da funcionalidade de login do sistema, onde será acrescentado de forma constante o número de requisições simultâneas até o ponto de falha.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Realizar login</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Não funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Nível</b></td>
+    <td class="tg-031e">Não Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Técnica</td>
+    <td class="tg-031e">Caixa Preta</b></td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Responsáveis</b></td>
+    <td class="tg-031e">Wesley</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pré-condições</b></td>
+    <td class="tg-031e">Os atores devem estar na tela principal do sistema, sem terem realizado login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pós-condições</b></td>
+    <td class="tg-031e">A falha do sistema após algumas iterações de teste.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Procedimento básico</b></td>
+    <td class="tg-031e">Os atores entram com os dados válidos nos campos de e-mail e senha para realizarem o login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Resultados esperados</b></td>
+    <td class="tg-031e">Número limite de usuários simultâneos utilizando a funcionalidade de login, sem que ocorra erros no login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - PERFORMANCE
+
+<table class="tg">
+  <tr>
+    <td class="tg-031e"><b>Descrição</b></td>
+    <td class="tg-031e">Teste de login de usuário.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de analisar o tempo de resposta da funcionalidade de login do sistema, onde será cronometrado a partir do momento de envio da requisição do pedido de login até a resposta de autenticação do usuário.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Realizar login</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Não funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Nível</b></td>
+    <td class="tg-031e">Não Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Responsáveis</b></td>
+    <td class="tg-031e">Wesley</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pré-condições</b></td>
+    <td class="tg-031e">Os atores devem estar na tela principal do sistema, sem terem realizado login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Pós-condições</b></td>
+    <td class="tg-031e">O usuário realizar login no sistema.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Procedimento básico</b></td>
+    <td class="tg-031e">Os atores entram com os dados válidos nos campos de e-mail e senha para realizarem o login.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Resultados esperados</b></td>
+    <td class="tg-031e">Coleta do tempo de resposta do login.<br>1. O usuário entra com os dados válidos de email e senha.<br>2. O sistema recebe a requisição de login.<br>3. É cronometrado o momento de envio.<br>4. O sistema retorna uma resposta para o usuário.<br>5. É cronometrado o momento de resposta.<br>6. É calculada a diferença nesses momentos de tempo.</td>
+  </tr>
+  <tr>
+    <td class="tg-031e"><b>Ponto no Ciclo de Vida</b></td>
     <td class="tg-031e">Execução do plano de testes</td>
   </tr>
 </table>
