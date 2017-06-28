@@ -302,3 +302,125 @@
     <td class="tg-031e">Execução do plano de testes</td>
   </tr>
 </table>
+
+## FLUXO PRINCIPAL - LOGIN DE USUÁRIO - LOGIN CORRETO
+
+<table class="tg">
+  <tr>
+    <th class="tg-e3zv"><b>Descrição</b></th>
+    <th class="tg-031e">Teste de login de usuário.</th>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</b></td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar o correto funcionamento do login</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</b></td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</b></td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de login</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve mostrar logar o usuário no sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator preenche os campos corretamente e realiza o login no sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;<br>2. O sistema identifica a existência do usuário na base de dados;<br>3. O sistema valida a senha de entrada;<br>4. O sistema permite o usuário de logar no mesmo.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
+
+## FLUXO ALTERNATIVO - LOGIN DE USUÁRIO - E-MAIL INVÁLIDO
+
+<table class="tg">
+  <tr>
+    <td class="tg-e3zv"><b>Descrição</td>
+    <td class="tg-031e">Teste de login de usuário (e-mail inválido).</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Objetivo</td>
+    <td class="tg-031e">Esse caso de teste tem a finalidade de testar se o usuário consegue entrar no sistema sem dados válidos</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Requisito</td>
+    <td class="tg-031e">Caso de Uso - Login de Usuário</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Foco de Qualidade</td>
+    <td class="tg-031e">Funcionalidade/Confiabilidade</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Nível</b></td>
+    <td class="tg-031e">Funcional</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Tipo</b></td>
+    <td class="tg-031e">Teste de Sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Técnica</b></td>
+    <td class="tg-031e">Caixa Preta</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ambiente</b></td>
+    <td class="tg-031e">Computador do Testador em acordo com o ambiente de teste definido, com acesso à internet</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Responsáveis</b></td>
+    <td class="tg-031e">Lucas</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pré-condições</b></td>
+    <td class="tg-031e">O ator deve estar na tela de login</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Pós-condições</b></td>
+    <td class="tg-031e">O sistema deve impedir o login do usuário, mostrando a mensagem de erro</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Procedimento básico</b></td>
+    <td class="tg-031e">O ator preenche os campos incorretamente e tenta realizar o login no sistema</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Resultados esperados</b></td>
+    <td class="tg-031e">1. O sistema valida os dados de entrada do usuário;2. O sistema identifica a existência de dados incorretos;3. O sistema inviabiliza o login;4. O sistema mostra a mensagem de erro.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv"><b>Ponto no Ciclo de Vida</b></td>
+    <td class="tg-031e">Execução do plano de testes</td>
+  </tr>
+</table>
