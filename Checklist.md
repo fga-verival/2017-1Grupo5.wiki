@@ -14,7 +14,7 @@
 
 ### 1.1.1 Fluxo Principal
 
-* [ x ] O sistema valida os dados de entrada do usuário
+* [x] O sistema valida os dados de entrada do usuário
 * [ x ] O sistema busca na base de dados pela chave de cadastro (e-mail), para verificar a existência dessa chave, a fim de evitar duplicações;
 * [ x ] O sistema envia uma mensagem de cadastro realizado para o usuário;
 * [ x ] O sistema envia um e-mail de confirmação de conta para o e-mail do registro da conta;
