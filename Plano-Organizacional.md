@@ -36,7 +36,7 @@
 [6. Referência Bibliográfica](#6-referência-bibliográfica)
 
 # 1. Introdução
-<p align="justify">&emsp;&emsp;Em um software, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o que o cliente espera. A segunda área de requisitos citada são os mais abstratos ao entendimento de partes interessadas leigas em assuntos técnicos da área de tecnologia, eles abrangem a forma de medir para poder verificar se o <i>software</i> está de acordo com o esperado em nível de funcionalidades independentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
+<p align="justify">&emsp;&emsp;Em um <i>software</i>, tanto os requisitos funcionais, quanto os não funcionais, devem estar em acordo com o esperado no planejamento. A área de requisitos não funcionais é a mais abstrata ao entendimento de partes interessadas, principalmente, à profissionais que não tiveram um bom poder de abstração sobre soluções tecnológicas. O principal objetivo em realizar testes em cima de requisitos dos dois tipos, é que eles abrangem a verificação do <i>software</i> em questões de que se ele está de acordo com o esperado em nível de funcionalidades independentes e dependentes. Logo abaixo são listadas as faixas de qualidade para os requisitos não funcionais.</p>
 
 * Funcionalidade;
 * Usabilidade;
@@ -52,10 +52,10 @@
 <p align="justify">&emsp;&emsp;A fim de seguir a proposta citada no paragrafo anterior, este documento tem como objetivo criar um roteiro de métricas de desempenho a serem medidas em uma aplicação desenvolvida em Ruby on Rails.</p>
 
 ## 1.2 Visão Geral
-<p align="justify">&emsp;&emsp;Primeiro será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finalizando este documento, será apresentado os resultados esperados pelo time.</p>
+<p align="justify">&emsp;&emsp;Primeiramente, será detalhado o tema, no caso, desempenho de software e como como propor soluções para problemas referentes utilizando ferramentas estudadas. Logo em seguida será detalhado o projeto que será usado para estudo, depois a modelagem do processo de trabalho da equipe e em sequência é disponibilizado o cronograma e seus artefatos derivados. Finalizando este documento, será apresentado os resultados esperados pelo time.</p>
 
 # 2. Tema
-<p align="justify">&emsp;&emsp;Este tópico tem o intuito de descrver o tema escolhido para elaboração do artigo e seus problemas. Será detalhada a proposta de solução e as técnicas e ferramentas que serão usadas para seguir o projeto com sucesso.</p>
+<p align="justify">&emsp;&emsp;Este tópico tem o intuito de descrever o tema escolhido para elaboração do trabalho e seus problemas. Será detalhada a proposta de solução e as técnicas e ferramentas que serão usadas para seguir o projeto com sucesso.</p>
 
 ## 2.1 Descrição
 <p align="justify">&emsp;&emsp;Segundo o site da funpar [3], o teste de desempenho é uma classe de testes implementada e executada para caracterizar e avaliar o desempenho relacionado a características do objetivo do teste, como perfis de andamento, fluxo de execução, tempos de resposta, confiabilidade e limites operacionais. Com base nessa definição e ainda no material fornecido no site, o tipos de testes escolhidos para serem realizados neste projeto são:</p>
@@ -115,23 +115,19 @@
 
 # 3. Projeto
 ## Product Backlog
- Para a idealização do projeto modelo, criou-se duas histórias de usuário base para o sistema, considerando-se como a menor pontuação representando a criação de uma controller integrada com uma view, sendo a pontuação mínima igual a 2.
+ Para a idealização da escolha de projeto modelo, criou-se duas histórias de usuário base para iniciar a busca de um <i>software</i>.
 
 | US |      Descrição     |  Pontuação |
 |----|:-----------------------------------------------------------------------------------------------------:|--:|
-| 01 |  Como usuário, quero manter minha própria conta, para que eu possa utilizar o serviço de lista.       | 5 |
-| 02 |  Como usuário, quero manter um registro do que desejo comprar, para que eu possa gerenciar esta lista.| 5 |
+| 01 |  Eu, como usuário, desejo logar e deslogar no sistema.       | - |
+| 02 |  Eu, como usuário, quero manter serviços básicos em cima de um aspecto do sistema. Ex: criar, editar e deletar algum objeto.| - |
 
 ## Critérios de Aceitação
 * US01
-   * Usuário deve estar logado para poder operar a lista;
-   * A senha deve possuir de 1 até 10 caracteres;
-   * A senha deve suportar qualquer tipo de caractere;
-   * O username deve possuir de 3 a 10 caracteres;
-   * O username deve ter apenas letras e números em sua constituição.
+   * Validação de acesso via email e senha;
+   * Acesso gratuito;
 * US02
-   * Os produtos da lista deverão ter operações de um CRUD completo;
-   * Os produtos adicionados deverão ter um id, nome do produto, descrição, data de adição e de alteração.
+   * Poder manipular a forma de criar, editar e deletar um objeto do sistema;
 
 ## Benchmarking Testing
 O teste de benchmarking funciona por meio de referências dadas para medir a performance, no caso do projeto, as referências serão a partir dos requisitos não funcionais. 
@@ -159,7 +155,7 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 |:-:|:-:|:-:|:-:|
 |**Escolher objetivos de controle**|Escolha dos pontos do projeto que devem ser realizadas as análises|Equipe|VER 1|
 |**Definir estratégia e critérios de análise**|Modelagem dos processos, estratégias de análise e definição das métricas e seus indicadores|Gerente de Testes, Analista de Testes e Líder de Testes|VER 2 e VER 3|
-|**Definir Cronograma de Ver&Val**|Elaboração da EAP e do Cronograma|Equipe|VER 2|
+|**Definir Cronograma de Ver&Val**|Elaboração da EAP|Equipe|VER 2|
 |**Escolher e preparar ambiente de Testes**|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Arquiteto de Testes e Testadores|VER 3|
 |**Definir ferramentas, técnicas e papéis**|Escolher ferramentas para testes, técnicas de verificação e definir papéis para a equipe|Arquiteto de Testes, Analista de Testes e Gerente de Testes|VER 3|
 |**Execução dos Testes**|Executar testes|Analista de automação de Testes, Testadores e Líder de Testes|VER 4 e VER 5|
@@ -168,17 +164,25 @@ O teste de benchmarking funciona por meio de referências dadas para medir a per
 ## 4.2 Modelagem dos Testes
 <p align="justify">&emsp;&emsp;A modelagem do processo de testes se encaixa paralelamente dentro das atividades do processo de verificação.</p>
 
+* **1º Versão:**
+
 ![processo de testes](https://cloud.githubusercontent.com/assets/18271197/26409049/d9507526-4075-11e7-825c-b06f11261df9.png)
+
+<p align="justify">&emsp;&emsp;Ao decorrer do andamento do projeto, foram notadas alguns pontos no processo que deveriam ser modificados ou melhorados. No caso de processo de testes, foi percebido que para poder gerar casos de testes consistentes e que tivessem base para poder expressar seus limites de qualidade, seria necessário primeiro a geração de casos de uso abstratos. Outra mudança feita em questão de ver a necessidadade de aplicar a inspeção em cima dessas descrições citadas em busca de fortalecer a consistência do processo.
+
+* **2º Versão:**
+
+![processo de testes](https://user-images.githubusercontent.com/18271197/27618316-e17b4398-5b91-11e7-8109-fd4db213af78.png)
 
 ### 4.2.1 Descrição
 
-* **Descrição dos losangos**
->* **Cinza:** inspeção realizada pelo Gerente e Líder de Testes
->* **Amarelo:** Comparação dos dados do projeto em questão com os adicionados da primeira atividades
+* **Descrição do losango**
+>* **Cinza:** inspeção realizada pelo Gerente e Líder de Testes.
 
 |Atividade|Descrição|Papéis|Referência ao processo de verificação|
 |:-:|:-:|:-:|:-:|
 |**Adicionar dados de testes de desempenho**|Procurar e anotar dados de outros projetos parecidos para futuras comparações|Equipe|Escolher objetivos de controle|
+|**Gerar os Casos de Uso abstratos**|Descrever casos de uso para que os casos de testes tenham algum ponto de partida|Analista de Testes e Gerente de Testes|Definir estratégia e critérios de análise|
 |**Gerar os Casos de testes abstratos**|Descrever casos de testes de base para a execução|Analista de Testes e Gerente de Testes|Definir estratégia e critérios de análise|
 |**Gerar Script de Desempenho**|Elaboração da EAP e do Cronograma|Analista de Testes e Líder de Testes|Definir estratégia e critérios de análise|
 |**Plano de Testes**|Definir responsáveis por executarem os testes e as configurações do ambiente da máquina|Gerente de Testes|Definir técnicas, ferramentas e papéis|
