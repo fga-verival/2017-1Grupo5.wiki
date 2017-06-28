@@ -79,14 +79,32 @@
   <tr>
     <th class="tg-wsnc">Métricas</th>
     <th class="tg-wsnc">Descrição</th>
-    <th class="tg-wsnc">Indicadores</th>
+    <th class="tg-wsnc">Indicador Bom</th>
     <th class="tg-wsnc">Respostas</th>
   </tr>
   <tr>
-    <td class="tg-e3zv">[Adicionar]</td>
-    <td class="tg-yw4l">[Adicionar].</td>
-    <td class="tg-yw4l">[Adicionar].</td>
-    <td class="tg-yw4l">[Adicionar].</td>
+    <td class="tg-e3zv">Wall Time</td>
+    <td class="tg-yw4l">medição real do tempo decorrido durante o teste de performance. Wall Time é afetado por qualquer outro processo que esteja rodando simultaneamente.</td>
+    <td class="tg-yw4l">1 segundo </td>
+    <td class="tg-yw4l">Verificar processos concorrentes.</td>
+  </tr>
+ <tr>
+    <td class="tg-e3zv">Process Time</td>
+    <td class="tg-yw4l">o tempo usado pelo processo. Diferentemente do Wall Time, essa métrica não é afetada por processos concorrentes.</td>
+    <td class="tg-yw4l">1 segundo </td>
+    <td class="tg-yw4l">Verificar processos concorrentes.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Memory</td>
+    <td class="tg-yw4l">Mede a quantidade de memória usada para o teste de performance.</td>
+    <td class="tg-yw4l">1 segundo</td>
+    <td class="tg-yw4l">Verificar quantidade de objetos.</td>
+  </tr>
+  <tr>
+    <td class="tg-e3zv">Objects</td>
+    <td class="tg-yw4l">medição do número de objetos criados no tempo de execução do teste de performance.</td>
+    <td class="tg-yw4l">1 segundo</td>
+    <td class="tg-yw4l">Verificar acoplamentos.</td>
   </tr>
 </table>
 
