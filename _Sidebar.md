@@ -2,6 +2,7 @@
 - [[Plano Organizacional]]
 - [[Trabalho Final T2]]
 - [[Checklist]]
+- [[Descrição de Caso de Uso]]
 - [[Descrição de Caso de Teste]]
 - [[Plano de Teste]]
 
