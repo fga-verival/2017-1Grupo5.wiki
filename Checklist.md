@@ -77,15 +77,15 @@
   * A simulação com 25 usuários simultâneos requisitando somente a página e não o login fizeram com que o processamento fosse bastante consumido.
 
 * [ ] O sistema finalizar a atividade de forma a se manter estável e funcional.
-A partir da hipótese do teste de 25 usuários, testar o login com 1000 usuários simultâneos seria uma carga excessiva.
+  * A partir da hipótese do teste de 25 usuários, testar o login com 1000 usuários simultâneos seria uma carga excessiva.
 
 ## 2.2 Testes de Stress
 
 * [ ] Número limite de usuários simultâneos utilizando a funcionalidade de login, sem que ocorra erros no login.
-Não foi possível criar o login do usuário via post para que a execução do teste fosse efetuada de maneira automatizada. Entretanto com requisições get comuns, a partir de cinco minutos a resposta do hardware do servidor passou a ter um delay alto por conta do grande processamento.
+  * Não foi possível criar o login do usuário via post para que a execução do teste fosse efetuada de maneira automatizada. Entretanto com requisições get comuns, a partir de cinco minutos a resposta do hardware do servidor passou a ter um delay alto por conta do grande processamento.
 
 * [ ] A falha do sistema após algumas iterações de teste.
-O sistema não chegou a falhar no tempo de execução do teste.
+  * O sistema não chegou a falhar no tempo de execução do teste.
 
 ## 2.3 Testes de Performance
 
