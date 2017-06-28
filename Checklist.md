@@ -1,7 +1,12 @@
+## Índice
+
 [1. Testes Funcionais](#1-testes-funcionais)
 >[1.1 Registro de Conta](#11-registro-de-conta)
 
 >[1.1.1 Fluxo Principal](#111-fluxo-principal)
+
+---------------
+<br>
 
 # 1. Testes Funcionais
 
