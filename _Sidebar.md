@@ -1,11 +1,9 @@
 # Projeto Final
 - [[Plano Organizacional]]
+- [[Plano de Qualidade]]
+- [[Plano de Teste]]
 - [[Trabalho Final T2]]
 - [[Checklist]]
-- [[Descrição de Casos de Uso]]
-- [[Descrição de Casos de Teste]]
-- [[Plano de Teste]]
-- [[Plano de Qualidade]]
 - [[Projeto Base]]
 
 # Cruzadas
