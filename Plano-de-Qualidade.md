@@ -119,9 +119,18 @@ Ferramentas de teste podem ser encontradas em: [Plano de teste](https://github.c
 ## 5.2 Desempenho do processo
 <p align="justify">&emsp;&emsp; O processo a seguir foi definido como forma de avaliar os artefatos produzidos: </p>
 
-[inserir processo]
+![processo artefatos](https://user-images.githubusercontent.com/18271197/27748158-aa8c31ac-5da4-11e7-9e41-59558f2067f9.png)
 
-[explicação das atividades]
+* **Levantar requisitos:** Escolher requisitos que serviram como base para a escolha de um <i>software</i> a ser testado.
+* **Escolher áreas de qualidade:** Escolher áreas de qualidade que serão a base dos objetivos de teste do projeto. 
+* **Escolher ferramentas de testes:** Escolher e analisar ferramentas que irão automatizar testes não funcionais e ferramentas de verificação de objetivos.
+* **Levantar métricas:** Pesquisar e avaliar viabilidade das melhores métricas em acordo com as áreas de qualidade.
+
+* **Produzir Artefatos:** Tem por finalidade a elaboração dos Planos de Gerenciamento, feitos pela equipe de gestão do projeto, bem como demais artefatos do RUP. Os artefatos do RUP devem ser baseados em modelos definidos pela IBM e os Planos de Gerenciamento devem estar alinhados às sugestões de tópicos do PMBOK.
+
+* **Verificar Qualidade dos artefatos:** Revisão dos artefatos produzidos, tendo como responsáveis a equipe de gerenciamento e coaches.
+
+* **Propor Melhorias:** Serão feitas propostas de melhorias, caso seja necessário, após a verificação da qualidade dos artefatos.
 
 # 6. Referências
 
