@@ -93,13 +93,13 @@
   <tr>
     <td class="tg-e3zv">Wall Time</td>
     <td class="tg-yw4l">medição real do tempo decorrido durante o teste de performance. Wall Time é afetado por qualquer outro processo que esteja rodando simultaneamente.</td>
-    <td class="tg-yw4l">1 segundo </td>
+    <td class="tg-yw4l">0,5 segundo </td>
     <td class="tg-yw4l">Verificar processos concorrentes.</td>
   </tr>
  <tr>
     <td class="tg-e3zv">Process Time</td>
     <td class="tg-yw4l">o tempo usado pelo processo. Diferentemente do Wall Time, essa métrica não é afetada por processos concorrentes.</td>
-    <td class="tg-yw4l">1 segundo </td>
+    <td class="tg-yw4l">0,5 segundo </td>
     <td class="tg-yw4l">Verificar processos concorrentes.</td>
   </tr>
   <tr>
@@ -115,6 +115,8 @@
     <td class="tg-yw4l">Verificar acoplamentos.</td>
   </tr>
 </table>
+
+<a align="justify">Em um sitema, o tempo de resposta visível ao usuário é o tempo da métrica <i>wall</i> +  <i>process time</i> (Wannacot, 2000).Esperas de até um segundo dão a impressão de continuidade nas atividades entre usuário e sistema e tempo de dois segundos começam a incomoda-lo. (F. Nah, 2004 and Shneiderman 1984), com base nisso, na busca de definir um faixa aceitável dos indicadores, usou-se dessas referências citadas para definir o tempo de resposta, onde 0,5 seg para o <i>wall</i> e 0,5 seg para o <i>process time</i> garantindo ao menos o tempo máximo de aceitação ao usuário.</p>  
 
 # 5. Processo de qualidade
 
