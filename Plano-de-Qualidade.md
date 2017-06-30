@@ -6,10 +6,18 @@
 [2. PSM](#2-psm)
 
 [3. Ferramentas](#3-ferramentas)
+>[3.1 Ferramentas de testes não funcionais](#31-ferramentas-de-testes-não-funcionais)
+
+>[3.2 Google Drive](#32-google-drive)
+
+>[3.3 Checklist](#33-checklist)
 
 [4. Métricas](#4-métricas)
 
 [5. Processo de Qualidade](#5-processo-de-qualidade)
+>[5.1 Qualidade do Produto](#51-qualidade-do-produto)
+
+>[5.2 Desempenho do Processo](#52-desempenho-do-processo)
 
 [6. Referências](#6-referências)
 
@@ -35,10 +43,9 @@
 <p align="justify">&emsp;&emsp; O PSM pode ser dividido em três níveis: Categorias de Informação, Conceitos Mensuráveis e Medidas de Software. Sendo assim, ele organiza as necessidades de informação através dos atributos do produto ou do processo a serem medidos (BURGOS, 2009). Portanto, a utilização desta abordagem é mais adequada para projetos ainda em nível de desenvolvimento.</p>
 
 # 3. Ferramentas
-Ferramentas de teste podem ser encontradas em: [Plano de teste](https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-de-Teste)
 
-## 3.1 
-<p align="justify">&emsp;&emsp;.</p>
+## 3.1 Ferramentas de testes não funcionais
+<p align="justify">&emsp;&emsp;Ferramentas de teste automatizados podem ser encontradas em: [Plano de teste](https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-de-Teste).</p>
 
 ## 3.2 _Google Drive_
 <p align="justify">&emsp;&emsp; Ferramenta utilizada para gerar os artefatos propostos de forma que os membros da equipe possam trabalhar em conjunto.</p>
