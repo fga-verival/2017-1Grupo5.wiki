@@ -116,7 +116,7 @@
   </tr>
 </table>
 
-<a align="justify">Em um sitema, o tempo de resposta visível ao usuário é o tempo da métrica <i>wall</i> +  <i>process time</i> (Wannacot, 2000).Esperas de até um segundo dão a impressão de continuidade nas atividades entre usuário e sistema e tempo de dois segundos começam a incomoda-lo. (F. Nah, 2004 and Shneiderman 1984), com base nisso, na busca de definir um faixa aceitável dos indicadores, usou-se dessas referências citadas para definir o tempo de resposta, onde 0,5 seg para o <i>wall</i> e 0,5 seg para o <i>process time</i> garantindo ao menos o tempo máximo de aceitação ao usuário.</p>  
+<p align="justify">&emsp;&emsp;Em um sitema, o tempo de resposta visível ao usuário é o tempo da métrica <i>wall</i> +  <i>process time</i> (Wannacot, 2000).Esperas de até um segundo dão a impressão de continuidade nas atividades entre usuário e sistema e tempo de dois segundos começam a incomoda-lo. (F. Nah, 2004 and Shneiderman 1984), com base nisso, na busca de definir um faixa aceitável dos indicadores, usou-se dessas referências citadas para definir o tempo de resposta, onde 0,5 seg para o <i>wall</i> e 0,5 seg para o <i>process time</i> garantindo ao menos o tempo máximo de aceitação ao usuário.</p>  
 
 # 5. Processo de qualidade
 
