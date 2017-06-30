@@ -1,19 +1,39 @@
 ## Índice
 
-[1. Introdução](#1-introdução)
+[1. Processos](#1-processos)
+>[1.1 Ver&Val](#11-ver&Val)
 
-[2. Teste de Desempenho](#2-teste-de-desempenho)
+>[1.2 Testes](#12-testes)
+>>[1.2.1 Desempenho](#121-desempenho)
 
-[3. Processo](#3-processo)
+>>[1.2.2 Carga](#122-carga)
 
-[4. Conclusão](#4-conclusão)
+>>[1.2.3 _Stress_](#123-stress)
+
+>>[1.2.4 Funcionais](#124-funcionais)
+
+[2. Ferramentas](#2-ferramentas)
+>[2.1 _Ruby Prof_ e _Rails Perftest_](#21-ruby-prof-e-rails-perftest)
+
+>[2.2 _Siege_](#22-siege)
+
+>[2.3 _Checklis_](#23-checklist)
+
+[3. Conclusão](#3-conclusão)
 
 ----
 <br>
 
-## 1. Introdução
- 
-## 2. Teste de Desempenho
+# 1. Processos 
+
+## 1.1 Ver&Val
+
+## 1.2 Testes
+
+### 1.2.1 Desempenho
+
+<b>[Reavaliar este texto (Daqui ate ...)]</b>
+
 <p align="justify"> &emsp;&emsp; A partir da ferramenta interna do Ruby on Rails para teste de performance possui oito métricas[1]. As métricas escolhidas para o teste de performance foram quatro, listadas abaixo:</p>
 
  * <b>Wall Time</b>
@@ -40,6 +60,20 @@
 
 <p align="justify"> &emsp;&emsp; A quantidade de objetos pode indicar alguma anomalia que auxilia num provável consumo excessivo de memória e, por isso, é importante sua análise.</p>
 
-## 3. Processo
+<b>[Reavaliar este texto ... Aqui]</b>
 
-## 4. Conclusão
+### 1.2.2 Carga
+
+### 1.2.3 _Stress_
+
+### 1.2.4 Funcionais
+
+# 2. Ferramentas
+
+## 2.1 _Ruby Prof_ e _Rails Perftest_
+
+## 2.2 _Siege_
+
+## 2.3 _Checklist_
+
+# 3. Conclusão
