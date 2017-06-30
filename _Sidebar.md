@@ -1,12 +1,12 @@
 # Projeto Final
 - [[Plano Organizacional]]
->- [[Plano de Qualidade]]
->- [[Plano de Teste]]
->>- [[Descrição de Casos de Uso]]
->>- [[Descrição de Casos de Teste]]
->>- [[Checklist]]
+- [[Plano de Qualidade]]
+- [[Plano de Teste]]
+>- [[Descrição de Casos de Uso]]
+>- [[Descrição de Casos de Teste]]
+- [[Checklist]]
 - [[Projeto Base]]
-- [[Trabalho Final T2]]
+- [[Feedback da Equipe]]
 
 # Cruzadas
 - [Cruzada Gama - Revisões Técnicas](https://github.com/fga-verival/2017-1Grupo5/wiki/Cruzada-Gama)
