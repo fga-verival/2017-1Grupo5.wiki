@@ -32,35 +32,31 @@
 
 ### 1.2.1 Desempenho
 
-<b>[Reavaliar este texto (Daqui ate ...)]</b>
+<p align="justify"> &emsp;&emsp; A partir da ferramenta interna do <i>Ruby on Rails</i> para teste de performance, existem oito métricas[1]. As métricas escolhidas para o teste de performance foram as quatro listadas abaixo:</p>
 
-<p align="justify"> &emsp;&emsp; A partir da ferramenta interna do Ruby on Rails para teste de performance possui oito métricas[1]. As métricas escolhidas para o teste de performance foram quatro, listadas abaixo:</p>
+ * <b><i>Wall Time</i></b>
 
- * <b>Wall Time</b>
+<p align="justify"> &emsp;&emsp; Faz a medição real do tempo decorrido durante o teste de performance. <i>Wall Time</i> é afetado por qualquer outro processo que esteja rodando simultaneamente.</p>
 
-<p align="justify"> &emsp;&emsp; Faz a medição real do tempo decorrido durante o teste de performance. Wall Time é afetado por qualquer outro processo que esteja rodando simultaneamente.</p>
+<p align="justify"> &emsp;&emsp; Essa métrica é sempre importante para verificar se outros processos que rodam simultaneamente interferem de maneira significativa. Por vezes, um servidor comporta não apenas o <i>deploy</i> da aplicação, mas também outros processos que podem ou não fazer parte da aplicação e/ou podem ser separados do mesmo servidor.</p>
 
-<p align="justify"> &emsp;&emsp; Essa métrica é sempre importante para verificar se outros processos que rodam simultaneamente interferem de maneira significativa. Por vezes um servidor comporta não apenas o deploy da aplicação, mas também outros processos que podem ou não fazer parte da aplicação e/ou podem ser separados do mesmo servidor.</p>
+* <b><i>Process Time</i></b>
 
-* <b>Process Time</b>
+<p align="justify"> &emsp;&emsp; Mede o tempo usado pelo processo. Diferentemente do <i>Wall Time</i>, essa métrica não é afetada por processos concorrentes. Então, é provável que o tempo gasto pelo processo seja constante independente da carga da máquina.</p>
 
-<p align="justify"> &emsp;&emsp; Mede o tempo usado pelo processo. Diferentemente do Wall Time, essa métrica não é afetada por processos concorrentes. Então, é provável que o tempo gasto pelo processo seja constante independente da carga da máquina.</p>
+<p align="justify"> &emsp;&emsp; Aqui é importante ter uma medida para comparar com a medição em <i>Wall Time</i> e verificar se a diferença é muito significante.</p>
 
-<p align="justify"> &emsp;&emsp; Aqui é importante ter uma medida para comparar com a medição em Wall Time e verificar se a diferença é muito significante.</p>
-
-* <b>Memory</b>
+* <b><i>Memory</i></b>
 
 <p align="justify"> &emsp;&emsp; Mede a quantidade de memória usada para o teste de performance.</p>
 
 <p align="justify"> &emsp;&emsp; A quantidade de uso de memória é importante para a tomada de diversas decisões para uma aplicação, principalmente quando ela é escalável.</p>
 
-* <b>Objects</b>
+* <b><i>Objects</i></b>
 
 <p align="justify"> &emsp;&emsp; Faz a medição do número de objetos criados no tempo de execução do teste de performance.</p>
 
 <p align="justify"> &emsp;&emsp; A quantidade de objetos pode indicar alguma anomalia que auxilia num provável consumo excessivo de memória e, por isso, é importante sua análise.</p>
-
-<b>[Reavaliar este texto ... Aqui]</b>
 
 ### 1.2.2 Carga
 
@@ -79,7 +75,7 @@
 # 3. Conclusão
 <p align="justify"> &emsp;&emsp; Ao longo do trabalho a equipe observou alguns fatos e chegou a algumas conclusões que serão explicitadas nos paragrafos a seguir.
 </p>
-<p align="justify"> &emsp;&emsp; A primeira coisa a ser feita pela equipe foi um Plano Organizacional para ter conhecimento das habilidades dos integrantes para que assim fossem alocados em determinadas tarefas no trabalho. O objetivo seria medir o desempenho de uma aplicação desenvolvida em Ruby on Rails de acordo com um processo que passou por todo o processo de Verificação e Validação, como mostra no <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-Organizacional#4-processo">Item 4 - Processo</a> do Plano Organizacional.
+<p align="justify"> &emsp;&emsp; A primeira coisa a ser feita pela equipe foi um Plano Organizacional para ter conhecimento das habilidades dos integrantes para que assim fossem alocados em determinadas tarefas no trabalho. O objetivo seria medir o desempenho de uma aplicação desenvolvida em <i>Ruby on Rails</i> de acordo com um processo que passou por todo o processo de Verificação e Validação, como mostra no <a href="https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-Organizacional#4-processo">Item 4 - Processo</a> do Plano Organizacional.
 </p>
 <p align="justify"> &emsp;&emsp;Com a organização definida foram feitos mais dois artefatos, o Plano de Qualidade e o <i>Checklist</i>, este último com o objetivo de ter um controle do que a equipe de fato conseguiu testar e medir. Para nos guiar também fizemos uso das descrições dos casos de uso a serem medidos e descrição dos casos de testes a serem feitos.</p>
 <p align="justify"> &emsp;&emsp;Usamos de um projeto base para fazer todos os testes definidos, o que era possível logar e criar uma conta. Ao migrarmos para um software de complexidade maior e já disponível para uso no mercado, nos deparamos com sistuações adversas as encontradas ao executarmos nosso processo no Projeto Base.</p>
