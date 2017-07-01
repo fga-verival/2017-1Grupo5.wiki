@@ -2,16 +2,13 @@
 
 [1. Processos](#1-processos)
 >[1.1 Ver&Val](#11-ver&Val)
-<p align="justify">&emsp;&emsp;Procuramos modelar apenas o processo de verificação, pois não poderíamos inserir a validação de requisitos no nosso contexto já que não temos contato com o cliente do projeto testado. A maior dificuldade neste ponto foi a dificuldade da equipe em aderir ao processo, principalmente na definição de papéis, onde muito deles não poderiam ser seguidos a risca, mas de alguma forma testamos simula-los para ganho de experiência nesta área de estudo. Um ponto positivo que gostamos de seguir foi no momento da modelagem, a associação que procuramos realizar das atividades do processo com o pontos a serem atendidos do MPSBr.</p>
 
 >[1.2 Testes](#12-testes)
 >>[1.2.1 Desempenho](#121-desempenho)
 
->>[1.2.2 Carga](#122-carga)
+>>[1.2.2 Carga e Stress](#122-carga-e-stress)
 
->>[1.2.3 _Stress_](#123-stress)
-
->>[1.2.4 Funcionais](#124-funcionais)
+>>[1.2.3 Funcionais](#124-funcionais)
 
 [2. Ferramentas](#2-ferramentas)
 >[2.1 _Ruby Prof_ e _Rails Perftest_](#21-ruby-prof-e-rails-perftest)
@@ -28,6 +25,7 @@
 # 1. Processos
 
 ## 1.1 Ver&Val
+<p align="justify">&emsp;&emsp;Procuramos modelar apenas o processo de verificação, pois não poderíamos inserir a validação de requisitos no nosso contexto já que não temos contato com o cliente do projeto testado. A maior dificuldade neste ponto foi a dificuldade da equipe em aderir ao processo, principalmente na definição de papéis, onde muito deles não poderiam ser seguidos a risca, mas de alguma forma testamos simula-los para ganho de experiência nesta área de estudo. Um ponto positivo que gostamos de seguir foi no momento da modelagem, a associação que procuramos realizar das atividades do processo com o pontos a serem atendidos do MPSBr.</p>
 
 ## 1.2 Testes
 
@@ -59,11 +57,11 @@
 
 <p align="justify"> &emsp;&emsp; A quantidade de objetos pode indicar alguma anomalia que auxilia num provável consumo excessivo de memória e, por isso, é importante sua análise.</p>
 
-### 1.2.2 Carga
+### 1.2.2 Carga e _Stress_
+<p align="justify"> &emsp;&emsp; Por meio de ferramentas de automação, é possível realizar os testes de Carga e de <i>Stress</i> nas aplicações Ruby on Rails, que são testes para avaliar a performance dos sistemas em relação ao uso excessivo e em massa do mesmo, para verificar o nível de acesso que o mesmo pode suportar.</p>
 
-### 1.2.3 _Stress_
-
-### 1.2.4 Funcionais
+### 1.2.3 Funcionais
+<p align="justify"> &emsp;&emsp; Realizar testes por meio de Casos de Testes bem descritos de requisitos funcionais do sistema, onde a equipe selecionou, para o trabalho, duas funcionalidades básicas de CRUD do <i>software</i>.</p>
 
 # 2. Ferramentas
 
@@ -83,6 +81,8 @@ Ruby Prof (para interpretador MRI) e Rails Perftest são associados para criar t
 A ferramenta bombardeia a aplicação com requisições, porém, não foi possível criar simulações para efetuar o login, já que não foi possível acessa via post a página de login, sempre ocorrendo erro. Assim, fez-se a simulação através da referência de múltiplos acessos ao mesmo tempo com as páginas, sem necessariamente efetuar-se o login.
 
 ## 2.3 _Checklist_
+<p align="justify"> &emsp;&emsp; O <i>checklist</i> foi utilizado pela equipe para verificar se os testes estavam ou não de acordo com o funcionamento esperado do sistema, onde, a cada execução de teste, é possível observar se o produto está funcionando de maneira correta ao que foi proposto.</p>
+
 
 # 3. Conclusão
 <p align="justify"> &emsp;&emsp; Ao longo do trabalho a equipe observou alguns fatos e chegou a algumas conclusões que serão explicitadas nos paragrafos a seguir.
@@ -93,3 +93,6 @@ A ferramenta bombardeia a aplicação com requisições, porém, não foi possí
 <p align="justify"> &emsp;&emsp;Usamos de um projeto base para fazer todos os testes definidos, o que era possível logar e criar uma conta. Ao migrarmos para um software de complexidade maior e já disponível para uso no mercado, nos deparamos com sistuações adversas as encontradas ao executarmos nosso processo no Projeto Base.</p>
 <p align="justify"> &emsp;&emsp;Ao executarmos os testes em softwares existentes o nível de requisições inseridas pelos testes deixaram o equipamento muito lento não conseguindo chegar até o final desse procedimento, impedindo assim que a equipe colhesse tais informações.</p>
 <p align="justify"> &emsp;&emsp; Após executar todo o processo foi observado que  de fato é muito dificil medir requisitos não-funcionais e definir indicadores para tais métricas, para isso é necessário uma pesquisa bibliográfica bem aprofundada. A equipe se equivicou a princípio com os indicadores mas após mais algumas pesquisas foi possível ter isso bem definido. Como mostra o <a href= "https://github.com/fga-verival/2017-1Grupo5/wiki/Plano-de-Qualidade#4-m%C3%A9tricas">Item 4 - Métricas</a> do Plano de Qualidade.</p>
+
+## 3.1 Trabalhos Futuros
+A partir do processo, ferramentas e alguns dados obtidos, sugere-se como trabalho futuro um estudo sobre correlação entre satisfação do usuário e o tempo de resposta para determinada ação ou conjunto de ações de um caso de uso.
