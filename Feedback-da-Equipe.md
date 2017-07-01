@@ -68,8 +68,19 @@
 # 2. Ferramentas
 
 ## 2.1 _Ruby Prof_ e _Rails Perftest_
+Ruby Prof (para interpretador MRI) e Rails Perftest são associados para criar testes de performance profile ou benchmark, sendo o teste de profile mais profundo, podendo englobar mais tipos de teste.
+
+É interessante utilizar essas ferramentas para a análise de tempo gasto para os casos de teste de performance utilizadas, entretanto elas apresentam alguns problemas que não foi solucionado até o fim do trabalho, entre eles:
+* Em teste profile o gasto de memória sempre foi de 0 bytes, uma hipótese seria que o gasto do teste poderia ser de uma fração de bytes não contabilizados, entretanto isso não é certo e seria necessário averiguar com mais cuidado, já que tudo se consome memória para processamento e geralmente maior que 1 byte;
+
+* Em teste benchmarking, o teste de memória não era suportada;
+
+* Se torna complicado criar testes que envolvem concorrência com essa ferramenta.
 
 ## 2.2 _Siege_
+É uma ferramenta que faz teste de carga e stress. Como não foi possível criar testes que envolvem concorrência utilizando o Rails Perftest para os casos de teste de carga para login, foi escolhido a ferramenta opensource Siege.
+
+A ferramenta bombardeia a aplicação com requisições, porém, não foi possível criar simulações para efetuar o login, já que não foi possível acessa via post a página de login, sempre ocorrendo erro. Assim, fez-se a simulação através da referência de múltiplos acessos ao mesmo tempo com as páginas, sem necessariamente efetuar-se o login.
 
 ## 2.3 _Checklist_
 
