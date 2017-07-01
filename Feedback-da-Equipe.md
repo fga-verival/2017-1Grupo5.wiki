@@ -2,6 +2,7 @@
 
 [1. Processos](#1-processos)
 >[1.1 Ver&Val](#11-ver&Val)
+<p align="justify">&emsp;&emsp;Procuramos modelar apenas o processo de verificação, pois não poderíamos inserir a validação de requisitos no nosso contexto já que não temos contato com o cliente do projeto testado. A maior dificuldade neste ponto foi a dificuldade da equipe em aderir ao processo, principalmente na definição de papéis, onde muito deles não poderiam ser seguidos a risca, mas de alguma forma testamos simula-los para ganho de experiência nesta área de estudo. Um ponto positivo que gostamos de seguir foi no momento da modelagem, a associação que procuramos realizar das atividades do processo com o pontos a serem atendidos do MPSBr.</p>
 
 >[1.2 Testes](#12-testes)
 >>[1.2.1 Desempenho](#121-desempenho)
